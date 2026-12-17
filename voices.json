@@ -6,10 +6,11 @@
       "name": "عاقب عزيز",
       "madhab": "sunni",
       "file": "https://upload.wikimedia.org/wikipedia/commons/7/7d/The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3",
-      "credit": "Aaqib Azeez",
+      "credit": "Aaqib Azeez / Atcovi",
       "license": "CC0 1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3"
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3",
+      "alternateLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "id": "adhan-adam-synagda",
@@ -40,6 +41,26 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:AzaanMaahur.ogg"
+    },
+    {
+      "id": "adhan-andrewler",
+      "name": "أذان كامل — تسجيل Andrewler (CC BY-SA 4.0)",
+      "madhab": "sunni",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/86/Azan.ogg/Azan.ogg.mp3",
+      "credit": "Andrewler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Azan.ogg"
+    },
+    {
+      "id": "adhan-jarih",
+      "name": "أذان سنّي مقروء — Jarih (CC BY-SA 3.0)",
+      "madhab": "sunni",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/16/Adhan_wiki.oga/Adhan_wiki.oga.mp3",
+      "credit": "Jarih",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Adhan_wiki.oga"
     }
   ],
   "recordings": [
