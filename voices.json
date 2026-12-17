@@ -376,6 +376,114 @@
         "115": 1926.2
       },
       "n": 116
+    },
+    {
+      "id": "shiavoice-1dfta",
+      "item": "sabah",
+      "name": "دعاء الصباح — أباذر الحلواجي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-1dfta",
+      "sourcePage": "https://shiamedia.com/play-1dfta",
+      "credit": "أباذر الحلواجي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-d1tub",
+      "item": "sabah",
+      "name": "دعاء الصباح — الشيخ حسين الأكرف (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-d1tub",
+      "sourcePage": "https://shiamedia.com/play-d1tub",
+      "credit": "الشيخ حسين الأكرف / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-6x151",
+      "item": "sabah",
+      "name": "دعاء الصباح — الشيخ باقر المقدسي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-6x151",
+      "sourcePage": "https://shiamedia.com/play-6x151",
+      "credit": "الشيخ باقر المقدسي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-7579g",
+      "item": "sabah",
+      "name": "دعاء الصباح — باسم الكربلائي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-7579g",
+      "sourcePage": "https://shiamedia.com/play-7579g",
+      "credit": "باسم الكربلائي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-xde61",
+      "item": "sabah",
+      "name": "دعاء الصباح — إبراهيم عبدالأمير البرباري (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-xde61",
+      "sourcePage": "https://shiamedia.com/play-xde61",
+      "credit": "إبراهيم عبدالأمير البرباري / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-2mq91",
+      "item": "sabah",
+      "name": "دعاء الصباح — الحاج محمد النجار (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-2mq91",
+      "sourcePage": "https://shiamedia.com/play-2mq91",
+      "credit": "الحاج محمد النجار / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-1p7aL",
+      "item": "ahd",
+      "name": "دعاء العهد — محمود شاهين (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-1p7aL",
+      "sourcePage": "https://shiamedia.com/play-1p7aL",
+      "credit": "محمود شاهين / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-yffa9",
+      "item": "ahd",
+      "name": "دعاء العهد — السيد وليد المزيدي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-yffa9",
+      "sourcePage": "https://shiamedia.com/play-yffa9",
+      "credit": "السيد وليد المزيدي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-h8c5b",
+      "item": "ahd",
+      "name": "دعاء العهد — مهدي المنوري (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-h8c5b",
+      "sourcePage": "https://shiamedia.com/play-h8c5b",
+      "credit": "مهدي المنوري / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-rpeh9",
+      "item": "ahd",
+      "name": "دعاء العهد — باسم الكربلائي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-rpeh9",
+      "sourcePage": "https://shiamedia.com/play-rpeh9",
+      "credit": "باسم الكربلائي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-u3u9p",
+      "item": "ahd",
+      "name": "دعاء العهد — محسن فرهمند آزاد (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-u3u9p",
+      "sourcePage": "https://shiamedia.com/play-u3u9p",
+      "credit": "محسن فرهمند آزاد / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-pprew",
+      "item": "ahd",
+      "name": "دعاء العهد — الشيخ موسى الأسدي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-pprew",
+      "sourcePage": "https://shiamedia.com/play-pprew",
+      "credit": "الشيخ موسى الأسدي / صوت الشيعة",
+      "sourceType": "external-public-stream"
     }
   ]
 }
