@@ -61,6 +61,24 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Adhan_wiki.oga"
+    },
+    {
+      "id": "adhan-rahim-moazenzadeh",
+      "name": "رحيم مؤذن‌زاده الأردبيلي",
+      "madhab": "shia",
+      "file": "https://dl.namaz.ir/s/c/other/azan/rahim_moazenzadeh.mp3",
+      "credit": "رحيم مؤذن‌زاده — ستاد اقامه نماز",
+      "sourcePage": "https://namaz.ir/",
+      "sourceType": "external-official-download"
+    },
+    {
+      "id": "adhan-salim-moazenzadeh",
+      "name": "سليم مؤذن‌زاده الأردبيلي",
+      "madhab": "shia",
+      "file": "https://dl.namaz.ir/s/c/other/azan/salim_moazenzadeh.mp3",
+      "credit": "سليم مؤذن‌زاده — ستاد اقامه نماز",
+      "sourcePage": "https://namaz.ir/",
+      "sourceType": "external-official-download"
     }
   ],
   "recordings": [
