@@ -23,6 +23,7 @@ button.pri{background:var(--acc);color:#1b1407}button:disabled{opacity:.5}
 #log{white-space:pre-wrap;font-size:13px;color:var(--mut)}.ok{color:var(--ok)}.no{color:var(--no)}
 code{background:#0e1629;border:1px solid var(--line);border-radius:8px;padding:2px 6px;direction:ltr;display:inline-block;word-break:break-all}
 #sync675{position:fixed;inset:0;z-index:50;background:rgba(5,9,20,.8);display:flex;justify-content:center;overflow:auto}.sy-box{width:100%;max-width:720px;background:var(--bg);min-height:100%;padding:12px 14px 40px}.sy-top{display:flex;gap:10px;align-items:center;margin-bottom:10px}.sy-top b{display:block;font-size:17px}.sy-top small{color:var(--mut)}.sy-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.sy-time{font:700 18px monospace;min-width:110px;direction:ltr}.sy-now{margin:12px 0 8px;padding:14px;border-radius:14px;background:var(--card);border:1px solid var(--line)}.sy-now p{margin:6px 0 0;font-size:22px;line-height:1.9}.sy-now small{color:var(--acc)}.sy-mark{width:100%;padding:22px!important;font-size:20px!important;background:var(--acc)!important;color:#1b1407!important;position:sticky;top:0;z-index:2}.sy-list{display:grid;gap:4px;max-height:45vh;overflow:auto;margin-top:8px}.sy-row{display:flex;gap:10px;text-align:right;background:#0f1730!important;font-weight:400!important;padding:8px 10px!important}.sy-row em{font-style:normal;font-family:monospace;color:var(--mut);min-width:46px}.sy-row.ok em{color:var(--ok)}.sy-row.on{outline:2px solid var(--acc)}.sy-row.au em{color:#7fb3ff}.sy-row.pl{background:#1d2b55!important}.sy-row.pl span{color:#fff;font-weight:700}.sy-auto{width:100%;margin-top:10px;padding:16px!important;font-size:18px!important;background:#2f6fe0!important;color:#fff!important}.sy-auto:disabled{opacity:.4}.sy-an{margin:6px 0 0;min-height:1.4em}.sy-steps{background:#0f1730;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 10px;font-size:14px;line-height:1.9;color:var(--mut)}.sy-steps b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--acc);color:#1b1407;font-size:12px;margin:0 2px}.sy-steps u{color:var(--ink)}.sy-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}.sy-err{color:var(--no)}.sy-file{display:inline-block;color:var(--acc);text-decoration:underline;cursor:pointer;margin:0}
+.ay-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.ay-actions button{flex:1 1 130px}.ay-fields{display:grid;gap:12px;margin-top:14px}.ay-edit-box{background:#0f1730;border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:8px}.ay-edit-box .ay-edit-box{background:var(--card);margin:5px 0}.ay-edit-head{display:flex;justify-content:space-between;gap:8px;align-items:center}.ay-danger{color:#ffb3ab;background:#3a1f25;padding:7px 12px}.ay-field{margin:0}.ay-field input,.ay-field select,.ay-field textarea{margin-top:5px}.ay-edit-box h3{font-size:14px;margin:8px 0 0}.ay-sublist{display:grid;gap:6px}.ay-save{position:sticky;bottom:0;background:var(--card);padding:8px 0 12px;margin-top:12px;border-top:1px solid var(--line);z-index:4}.ay-save small{display:block;min-height:22px}.ay-edit-box input[type=file]{font-size:13px}
 </style>
 </head>
 <body>
@@ -114,6 +115,14 @@ service cloud.firestore {
 <p style="margin:10px 0 0"><button class="pri" id="fbSave">حفظ وتفعيل</button> <span id="fbMsg" class="mut"></span></p>
 </details>
 </section>
+<section class="card" id="extrasCard" hidden>
+<h2>إدارة المحتوى</h2>
+<p class="mut">القرآن والتعقيبات والمعارف تظهر في إصدار التطبيق الداعم لهذا القسم. الأصوات الجديدة تُدمج في قائمة الأصوات الحالية.</p>
+<div class="ay-actions"><button type="button" id="extrasPreset">تجهيز الإضافات المطلوبة</button><button type="button" id="extrasAdhan">إضافة أصوات الأذان الأربعة</button></div>
+<div id="extrasTabs" class="seg seg2" role="group" aria-label="أقسام إدارة المحتوى"><button data-section="reciters" aria-pressed="true" type="button">القرآن</button><button data-section="prayers" aria-pressed="false" type="button">التعقيبات</button><button data-section="knowledge" aria-pressed="false" type="button">المعارف</button></div>
+<div id="extrasFields" class="ay-fields"></div>
+<div class="ay-save"><div class="ay-actions"><button type="button" id="extrasReload">إعادة تحميل</button><button class="pri" type="button" id="extrasSave" disabled>حفظ ونشر</button></div><small id="extrasStatus" role="status"></small></div>
+</section>
 <section class="card" id="list" hidden>
 <h2>الصور الموجودة بالمتجر <small id="cnt"></small></h2>
 <div class="seg seg2" id="gFilter" style="margin-bottom:10px"></div>
@@ -150,8 +159,8 @@ async function loadV(){const r=await api('voices.json');if(r.status===404){vcat=
 async function saveV(msg){for(let i=0;i<3;i++){const r=await api('voices.json',{method:'PUT',body:JSON.stringify({message:msg,content:b64u(JSON.stringify(vcat,null,1)),sha:vSha||undefined,branch:cfg.branch})});if(r.ok){vSha=(await r.json()).content.sha;return;}if(r.status===409||r.status===422){const a=vcat.adhan,b=vcat.recordings;await loadV();const ia=new Set(vcat.adhan.map(x=>x.id)),ib=new Set(vcat.recordings.map(x=>x.id));a.forEach(x=>{if(!ia.has(x.id))vcat.adhan.push(x);});b.forEach(x=>{if(!ib.has(x.id))vcat.recordings.push(x);});continue;}throw new Error('حفظ قائمة الأصوات '+r.status);}}
 function itemName(id){const x=ITEMS.find(i=>i[0]===id);return x?x[1]:id;}
 function renderV(){const all=vcat.adhan.map(a=>({k:'adhan',x:a,t:(a.madhab==='sunni'?'أذان سنّي':'أذان شيعي')})).concat(vcat.recordings.map(r=>({k:'rec',x:r,t:itemName(r.item)})));$('vcnt').textContent='('+all.length+')';$('vgrid').innerHTML='';
- all.forEach(o=>{const d=document.createElement('div');d.style.cssText='display:flex;gap:10px;align-items:center;background:#0f1730;border:1px solid var(--line);border-radius:12px;padding:8px 10px';d.innerHTML='<span style="flex:1"><b></b><br><small></small></span><audio controls preload="none" style="width:150px;height:34px"></audio><button type="button" style="background:#3a1f25;color:#ffb3ab;padding:8px 10px">حذف</button>';d.querySelector('b').textContent=o.x.name;d.querySelector('small').textContent=o.t;d.querySelector('audio').src=rawBase()+o.x.file;d.querySelector('button').onclick=()=>delV(o,d);$('vgrid').appendChild(d);});}
-async function delV(o,el){if(!confirm('تحذف «'+o.x.name+'»؟'))return;try{if(o.k==='adhan')vcat.adhan=vcat.adhan.filter(x=>x.id!==o.x.id);else vcat.recordings=vcat.recordings.filter(x=>x.id!==o.x.id);await saveV('حذف '+o.x.id);const g=await api(o.x.file);if(g.ok){const j=await g.json();await api(o.x.file,{method:'DELETE',body:JSON.stringify({message:'حذف '+o.x.file,sha:j.sha,branch:cfg.branch})});}el.remove();renderV();}catch(e){alert('ما گدرت أحذف: '+e.message);}}
+ all.forEach(o=>{const d=document.createElement('div');d.style.cssText='display:flex;gap:10px;align-items:center;background:#0f1730;border:1px solid var(--line);border-radius:12px;padding:8px 10px';d.innerHTML='<span style="flex:1"><b></b><br><small></small></span><audio controls preload="none" style="width:150px;height:34px"></audio><button type="button" style="background:#3a1f25;color:#ffb3ab;padding:8px 10px">حذف</button>';d.querySelector('b').textContent=o.x.name;d.querySelector('small').textContent=o.t;d.querySelector('audio').src=/^https:\/\//i.test(o.x.file)?o.x.file:rawBase()+o.x.file;d.querySelector('button').onclick=()=>delV(o,d);$('vgrid').appendChild(d);});}
+async function delV(o,el){if(!confirm('تحذف «'+o.x.name+'»؟'))return;try{if(o.k==='adhan')vcat.adhan=vcat.adhan.filter(x=>x.id!==o.x.id);else vcat.recordings=vcat.recordings.filter(x=>x.id!==o.x.id);await saveV('حذف '+o.x.id);if(!/^https:\/\//i.test(o.x.file)){const g=await api(o.x.file);if(g.ok){const j=await g.json();await api(o.x.file,{method:'DELETE',body:JSON.stringify({message:'حذف '+o.x.file,sha:j.sha,branch:cfg.branch})});}}el.remove();renderV();}catch(e){alert('ما گدرت أحذف: '+e.message);}}
 $('vSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;vtype=b.dataset.t;$('vSeg').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));vq.forEach(q=>{if(q.state==='wait'){q.type=vtype;paintQ(q);}});};
 const vdrop=$('vdrop');vdrop.onclick=()=>$('vfiles').click();$('vfiles').onchange=e=>{addV(e.target.files);e.target.value='';};
 vdrop.ondragover=e=>{e.preventDefault();vdrop.classList.add('on');};vdrop.ondragleave=()=>vdrop.classList.remove('on');vdrop.ondrop=e=>{e.preventDefault();vdrop.classList.remove('on');addV(e.dataTransfer.files);};
@@ -317,6 +326,130 @@ function vlog(t,c){const d=document.createElement('div');d.textContent=t;if(c)d.
 const renderV0=renderV;renderV=function(){renderV0();const rows=[...$('vgrid').children];const all=vcat.adhan.map(a=>({k:'adhan',x:a})).concat(vcat.recordings.map(r=>({k:'rec',x:r})));
  rows.forEach((d,i)=>{const o=all[i];if(!o||o.k!=='rec')return;d.style.flexWrap='wrap';const ok=o.x.timing&&Object.keys(o.x.timing).length;const s=d.querySelector('small');s.textContent+=ok?' · ✓ متزامن مع النص':' · ⚠ مو متزامن';
   const b=document.createElement('button');b.type='button';b.textContent=ok?'🎯 عدّل المزامنة':'🎯 زامن مع النص';b.style.cssText='flex-basis:100%;background:'+(ok?'#24304e':'var(--acc)')+';color:'+(ok?'var(--ink)':'#1b1407');b.onclick=()=>openSync(o.x);d.appendChild(b);});};
+(function(){
+const seed={"version": 1, "reciters": [{"id": "peshawa-kurdi", "name": "بيشه وا قادر الكردي", "folder": null, "urlTemplate": "https://cdn.mp3quran.net/download/audio/peshawa-kurdi/r1/{surah}.mp3", "surahCount": 114, "source": "https://mp3quran.org/eng/peshawa/downloads", "license": "متاح من مكتبة القرآن الصوتية وفق شروطها", "licenseUrl": "https://mp3quran.net/"}], "prayerReadings": [{"key": "fajr", "name": "الصبح", "readings": [{"surah": 89, "name": "الفجر", "note": "تذكّر النفس المطمئنة والرجوع إلى الله.", "verses": "89:27–30"}, {"surah": 91, "name": "الشمس", "note": "التدبّر في تزكية النفس وترك الفجور.", "verses": "91:9–10"}]}, {"key": "dhuhr", "name": "الظهر", "readings": [{"surah": 94, "name": "الشرح", "note": "التذكير بأن مع العسر يسراً.", "verses": "94:5–8"}, {"surah": 112, "name": "الإخلاص", "note": "التدبّر في توحيد الله وتنزيهه.", "verses": "112:1–4"}]}, {"key": "asr", "name": "العصر", "readings": [{"surah": 103, "name": "العصر", "note": "التذكير بالإيمان والعمل الصالح والتواصي بالحق والصبر.", "verses": "103:1–3"}, {"surah": 102, "name": "التكاثر", "note": "التذكير بالآخرة وعدم الانشغال بالتفاخر.", "verses": "102:1–8"}]}, {"key": "maghrib", "name": "المغرب", "readings": [{"surah": 55, "name": "الرحمن", "note": "التدبّر في نعم الله وشكره.", "verses": "55:13"}, {"surah": 56, "name": "الواقعة", "note": "التذكير بالقيامة والجزاء.", "verses": "56:1–10"}]}, {"key": "isha", "name": "العشاء", "readings": [{"surah": 67, "name": "الملك", "note": "التدبّر في ملك الله وغاية الابتلاء.", "verses": "67:1–2"}, {"surah": 97, "name": "القدر", "note": "التدبّر في فضل ليلة القدر؛ وردت قراءة السورة في تعقيب العشاء في مفاتيح الجنان.", "verses": "97:1–5", "source": "مفاتيح الجنان، تعقيب صلاة العشاء"}]}], "generalNote": "هذه السور مقترحات لوردٍ يومي بعد الصلوات، وليست تخصيصاً شرعياً لكل صلاة ولا وعداً بثواب معين. فضل تلاوة القرآن عام؛ انظر فاطر 29–30 والإسراء 82. وما نُقل من التعقيبات المأثورة ذُكر مصدره.", "knowledge": [{"id": "tawhid-ali", "title": "هكذا عرّف علي (ع) ربّه", "category": "التوحيد", "text": "لا تصحبه الأوقات، ولا تحدّه الصفات، ولا تأخذه السِّنات. سبق الأوقات كونه، والعدم وجوده، والابتداء أزله. بتشعيره المشاعر عُرف أن لا مشعر له، وبتجهيره الجواهر عُرف أن لا جوهر له، وبمضادته بين الأشياء عُرف أن لا ضد له، وبمقارنته بين الأشياء عُرف أن لا قرين له.", "source": "مقتطف من النص الوارد في الفيديو؛ نهج السعادة في مستدرك نهج البلاغة، ج 3 ص 49 (مع اختلاف ألفاظ بعض النسخ).", "verse": "﴿اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ﴾ — النور: 35"}]}, adhanSeeds=[{"id": "adhan-aaqib-azeez", "name": "عاقب عزيز", "madhab": "sunni", "file": "https://upload.wikimedia.org/wikipedia/commons/7/7d/The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3", "credit": "Aaqib Azeez", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3"}, {"id": "adhan-adam-synagda", "name": "أذان بصوت آدم", "madhab": "sunni", "file": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b0/Beautiful_adhan.ogg/Beautiful_adhan.ogg.mp3", "credit": "Adam-synagda", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "sourcePage": "https://commons.wikimedia.org/wiki/File:Beautiful_adhan.ogg"}, {"id": "adhan-prophets-mosque", "name": "أذان المسجد النبوي — تسجيل ejaz215 (CC BY 3.0)", "madhab": "sunni", "file": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/33937_ejaz215_call-to-prayer-from-the-prophet-s-mo.ogg/33937_ejaz215_call-to-prayer-from-the-prophet-s-mo.ogg.mp3", "credit": "ejaz215", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/", "sourcePage": "https://commons.wikimedia.org/wiki/File:33937_ejaz215_call-to-prayer-from-the-prophet-s-mo.ogg"}, {"id": "adhan-saeed-hatamzadeh", "name": "سعيد حاتم‌زاده — مقام ماهور (CC BY-SA 4.0)", "madhab": "shia", "file": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ae/AzaanMaahur.ogg/AzaanMaahur.ogg.mp3", "credit": "Saeed Hatamzadeh-Varmazyar", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "sourcePage": "https://commons.wikimedia.org/wiki/File:AzaanMaahur.ogg"}], surahs=["الفاتحة", "البقرة", "آل عمران", "النساء", "المائدة", "الأنعام", "الأعراف", "الأنفال", "التوبة", "يونس", "هود", "يوسف", "الرعد", "إبراهيم", "الحجر", "النحل", "الإسراء", "الكهف", "مريم", "طه", "الأنبياء", "الحج", "المؤمنون", "النور", "الفرقان", "الشعراء", "النمل", "القصص", "العنكبوت", "الروم", "لقمان", "السجدة", "الأحزاب", "سبأ", "فاطر", "يس", "الصافات", "ص", "الزمر", "غافر", "فصلت", "الشورى", "الزخرف", "الدخان", "الجاثية", "الأحقاف", "محمد", "الفتح", "الحجرات", "ق", "الذاريات", "الطور", "النجم", "القمر", "الرحمن", "الواقعة", "الحديد", "المجادلة", "الحشر", "الممتحنة", "الصف", "الجمعة", "المنافقون", "التغابن", "الطلاق", "التحريم", "الملك", "القلم", "الحاقة", "المعارج", "نوح", "الجن", "المزمل", "المدثر", "القيامة", "الإنسان", "المرسلات", "النبأ", "النازعات", "عبس", "التكوير", "الانفطار", "المطففين", "الانشقاق", "البروج", "الطارق", "الأعلى", "الغاشية", "الفجر", "البلد", "الشمس", "الليل", "الضحى", "الشرح", "التين", "العلق", "القدر", "البينة", "الزلزلة", "العاديات", "القارعة", "التكاثر", "العصر", "الهمزة", "الفيل", "قريش", "الماعون", "الكوثر", "الكافرون", "النصر", "المسد", "الإخلاص", "الفلق", "الناس"];
+const prayers=[['fajr','الصبح'],['dhuhr','الظهر'],['asr','العصر'],['maghrib','المغرب'],['isha','العشاء']];
+let sha=null,data=null,loaded=false,pending=false,dirty=false,section='reciters';
+const clone=x=>JSON.parse(JSON.stringify(x));
+const status=(s)=>{$('extrasStatus').textContent=s;};
+const changed=()=>{dirty=true;status('تعديلات غير منشورة — اضغط حفظ ونشر');};
+const key=prefix=>prefix+'-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8);
+const make=(tag,text='',klass='')=>{const n=document.createElement(tag);if(text)n.textContent=text;if(klass)n.className=klass;return n;};
+function button(text,fn,klass=''){const b=make('button',text,klass);b.type='button';b.onclick=fn;return b;}
+function field(holder,label,value,onChange,opts={}){
+ const wrap=make('label',label,'ay-field');let n;
+ if(opts.options){n=make('select');opts.options.forEach(([v,t])=>{const o=make('option',t);o.value=v;n.append(o);});}
+ else if(opts.area){n=make('textarea');n.rows=opts.rows||3;}
+ else {n=make('input');n.type=opts.type||'text';}
+ n.value=value==null?'':String(value);if(opts.placeholder)n.placeholder=opts.placeholder;if(opts.dir)n.dir=opts.dir;
+ n.oninput=()=>{onChange(n.value);changed();};wrap.append(n);holder.append(wrap);return n;
+}
+function box(title,holder,onRemove){const d=make('div','','ay-edit-box'),h=make('div','','ay-edit-head');h.append(make('strong',title));if(onRemove)h.append(button('حذف',onRemove,'ay-danger'));d.append(h);holder.append(d);return d;}
+function cleanUrl(s,template=false){const x=String(s||'').trim();if(!x)return '';try{const u=new URL(template?x.replaceAll('{surah}','001'):x);if(u.protocol!=='https:'||u.username||u.password||!u.hostname||template&&!x.includes('{surah}'))return '';return x;}catch(_){return '';}}
+const surahOpts=surahs.map((n,i)=>[String(i+1),(i+1)+' — '+n]);
+function normalize(j){
+ const out={...j,version:1,reciters:Array.isArray(j.reciters)?j.reciters:[],prayerReadings:Array.isArray(j.prayerReadings)?j.prayerReadings:[],knowledge:Array.isArray(j.knowledge)?j.knowledge:[],generalNote:typeof j.generalNote==='string'?j.generalNote:''};
+ out.reciters.forEach(r=>{r.surahUrls=r.surahUrls&&typeof r.surahUrls==='object'&&!Array.isArray(r.surahUrls)?r.surahUrls:{};});
+ prayers.forEach(([k,n])=>{let p=out.prayerReadings.find(x=>x.key===k);if(!p){p={key:k,name:n,readings:[],duas:[]};out.prayerReadings.push(p);}if(!Array.isArray(p.readings))p.readings=[];if(!Array.isArray(p.duas))p.duas=[];});
+ return out;
+}
+function renderReciters(holder){
+ holder.append(make('p','أضف رابط مصحف كامل، أو تسجيلات سور منفردة. استخدم {surah} في رابط المصحف للأرقام 001–114.','mut'));
+ holder.append(button('＋ إضافة قارئ',()=>{data.reciters.push({id:key('reciter'),name:'',urlTemplate:'',surahUrls:{},source:'',license:''});changed();paint();},'pri'));
+ if(!data.reciters.length)holder.append(make('p','لا يوجد قرّاء مضافون من اللوحة.','mut'));
+ data.reciters.forEach((r,i)=>{
+  const d=box(r.name||'قارئ جديد',holder,()=>{if(pending)return;if(confirm('تحذف القارئ من قائمة التطبيق؟ لن تُحذف الملفات الصوتية المخزّنة.')){data.reciters.splice(i,1);changed();paint();}});
+  field(d,'اسم القارئ',r.name,v=>r.name=v);
+  field(d,'رابط المصحف الكامل (اختياري)',r.urlTemplate,v=>r.urlTemplate=v,{type:'url',dir:'ltr',placeholder:'https://.../{surah}.mp3'});
+  field(d,'مصدر التسجيلات',r.source,v=>r.source=v,{dir:'auto',placeholder:'رابط المصدر أو اسمه'});
+  field(d,'ترخيص التسجيلات / إذن الاستخدام',r.license,v=>r.license=v,{placeholder:'رخصة أو إذن النشر'});
+  const entries=make('div','','ay-sublist');d.append(make('h3','التسجيلات المنفردة'),entries);
+  Object.keys(r.surahUrls).sort((a,b)=>+a-+b).forEach(number=>{
+   const row=box('سورة '+surahs[+number-1],entries,()=>{delete r.surahUrls[number];changed();paint();});
+   field(row,'رابط MP3',r.surahUrls[number],v=>r.surahUrls[number]=v,{type:'url',dir:'ltr'});
+   const url=cleanUrl(r.surahUrls[number]);if(url){const audio=make('audio');audio.controls=true;audio.preload='none';audio.src=url;audio.style.width='100%';row.append(audio);}
+  });
+  const add=make('div','','ay-edit-box');d.append(add);
+  let chosen='1',link='';
+  field(add,'السورة',chosen,v=>chosen=v,{options:surahOpts});
+  const urlInput=field(add,'رابط تسجيل السورة',link,v=>link=v,{type:'url',dir:'ltr',placeholder:'https://.../001.mp3'});
+  const upload=make('input');upload.type='file';upload.accept='.mp3,audio/mpeg';add.append(make('label','أو اختر ملف MP3 من جهازك (حتى 20 MB)'),upload);
+  const controls=make('div','','ay-actions');add.append(controls);
+  controls.append(button('إضافة الرابط',()=>{const v=cleanUrl(link);if(!v){status('أدخل رابط HTTPS صحيح للسورة');return;}if(r.surahUrls[chosen]&&!confirm('استبدال رابط السورة الحالي؟'))return;r.surahUrls[chosen]=v;changed();paint();}));
+  const uploadBtn=button('رفع MP3 وإضافته',async()=>{
+   if(pending)return;const f=upload.files&&upload.files[0],n=chosen;
+   if(!f||!(/\.mp3$/i.test(f.name)||f.type==='audio/mpeg')||f.size>20*1024*1024||f.size<128){status('اختار ملف MP3 صالح حجمه أقل من 20 MB');return;}
+   if(!confirm('أكد أن عندك إذن نشر هذا التسجيل. رفعه سيخزّن الملف في المستودع العام.'))return;
+   if(r.surahUrls[n]&&!confirm('استبدال تسجيل السورة الحالي؟'))return;
+   pending=true;uploadBtn.disabled=true;$('extrasSave').disabled=true;$('extrasReload').disabled=true;status('جاري رفع التسجيل…');
+   try{const path='quran/'+r.id+'/'+String(n).padStart(3,'0')+'-'+Date.now().toString(36)+'.mp3';const result=await api(path,{method:'PUT',body:JSON.stringify({message:'إضافة تسجيل سورة '+surahs[+n-1],content:await fileB64(f),branch:cfg.branch})});if(!result.ok)throw Error('GitHub '+result.status);r.surahUrls[n]=rawBase()+path;dirty=true;paint();status('تم رفع الملف؛ اضغط حفظ ونشر لإظهاره في التطبيق.');}
+   catch(e){status('لم يُرفع الملف: '+e.message);}finally{pending=false;uploadBtn.disabled=false;$('extrasSave').disabled=!loaded;$('extrasReload').disabled=false;}
+  });controls.append(uploadBtn);
+ });
+}
+function renderPrayers(holder){
+ field(holder,'التنبيه العام ومصدر فضل تلاوة القرآن',data.generalNote,v=>data.generalNote=v,{area:true,rows:4});
+ prayers.forEach(([key,name])=>{
+  const p=data.prayerReadings.find(x=>x.key===key),d=box('بعد صلاة '+name,holder);
+  p.readings.forEach((r,i)=>{
+   const row=box('سورة '+surahs[r.surah-1],d,()=>{p.readings.splice(i,1);changed();paint();});
+   field(row,'السورة',r.surah,v=>{r.surah=+v;r.name=surahs[r.surah-1];},{options:surahOpts});
+   field(row,'نوع القراءة',r.kind||'suggested',v=>r.kind=v,{options:[['suggested','ورد مقترح'],['reported','تعقيب مأثور (مع مصدر)']]});
+   field(row,'المعنى أو الفضل الموثّق',r.note,v=>r.note=v,{area:true});
+   field(row,'الآيات أو المرجع',r.verses,v=>r.verses=v);
+   field(row,'المصدر (مطلوب للمأثور)',r.source,v=>r.source=v);
+  });
+  d.append(button('＋ إضافة سورة',()=>{p.readings.push({surah:1,name:surahs[0],kind:'suggested',note:'',verses:'',source:''});changed();paint();}));
+  p.duas.forEach((r,i)=>{
+   const row=box('دعاء أو ذكر',d,()=>{p.duas.splice(i,1);changed();paint();});
+   field(row,'عنوان الدعاء أو الذكر',r.title,v=>r.title=v);
+   field(row,'النص',r.text,v=>r.text=v,{area:true,rows:5});
+   field(row,'المصدر أو بيان أنه ورد مقترح',r.source,v=>r.source=v);
+  });
+  d.append(button('＋ إضافة دعاء أو ذكر',()=>{p.duas.push({title:'',text:'',source:''});changed();paint();}));
+ });
+}
+function renderKnowledge(holder){
+ holder.append(button('＋ إضافة نص معرفي',()=>{data.knowledge.push({id:key('text'),title:'',category:'',text:'',verse:'',source:''});changed();paint();},'pri'));
+ data.knowledge.forEach((k,i)=>{const d=box(k.title||'نص جديد',holder,()=>{if(confirm('تحذف النص؟')){data.knowledge.splice(i,1);changed();paint();}});field(d,'العنوان',k.title,v=>k.title=v);field(d,'التصنيف',k.category,v=>k.category=v);field(d,'النص',k.text,v=>k.text=v,{area:true,rows:7});field(d,'الآية أو المرجع الإضافي',k.verse,v=>k.verse=v);field(d,'المصدر',k.source,v=>k.source=v);});
+}
+function paint(){
+ const h=$('extrasFields');h.replaceChildren();document.querySelectorAll('#extrasTabs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.section===section)));
+ if(!loaded||!data)return;
+ ({reciters:renderReciters,prayers:renderPrayers,knowledge:renderKnowledge})[section](h);
+}
+function validate(){
+ const out=clone(data),unique=new Set();
+ out.reciters.forEach(r=>{
+  r.name=String(r.name||'').trim();if(!r.name||!/^[a-z0-9-]{1,80}$/.test(r.id)||unique.has(r.id))throw Error('أكمل اسم القارئ وتأكد أنه غير مكرر');unique.add(r.id);
+  if(r.urlTemplate){r.urlTemplate=cleanUrl(r.urlTemplate,true);if(!r.urlTemplate)throw Error('رابط المصحف يحتاج HTTPS و {surah}');}
+  Object.keys(r.surahUrls).forEach(n=>{if(!/^(?:[1-9]|[1-9][0-9]|10[0-9]|11[0-4])$/.test(n)||!cleanUrl(r.surahUrls[n]))throw Error('رابط سورة غير صالح');r.surahUrls[n]=cleanUrl(r.surahUrls[n]);});
+  if(!r.urlTemplate&&!Object.keys(r.surahUrls).length)throw Error('أضف رابط مصحف أو تسجيل سورة للقارئ '+r.name);
+  r.surahCount=r.urlTemplate?114:Object.keys(r.surahUrls).length;r.folder=null;
+ });
+ out.prayerReadings.forEach(p=>{(p.readings||[]).forEach(r=>{if(!Number.isInteger(r.surah)||r.surah<1||r.surah>114||!String(r.note||'').trim())throw Error('أكمل بيانات السورة بعد صلاة '+p.name);r.name=surahs[r.surah-1];if(r.kind==='reported'&&!String(r.source||'').trim())throw Error('المصدر مطلوب للتعقيب المأثور بعد '+p.name);});(p.duas||[]).forEach(d=>{if(!String(d.title||'').trim()||!String(d.text||'').trim()||!String(d.source||'').trim())throw Error('أكمل عنوان ونص ومصدر الدعاء بعد '+p.name);});});
+ out.knowledge.forEach(k=>{if(!String(k.title||'').trim()||!String(k.text||'').trim()||!String(k.source||'').trim())throw Error('أكمل عنوان النص المعرفي ومحتواه ومصدره');});
+ return out;
+}
+async function reload(force=false){
+ if(pending)return;if(dirty&&!force&&!confirm('إلغاء التعديلات غير المنشورة؟'))return;
+ loaded=false;dirty=false;$('extrasSave').disabled=true;status('جاري تحميل المحتوى…');
+ try{const r=await api('content.json');if(r.status===404){sha=null;data=normalize({});}else{if(!r.ok)throw Error('GitHub '+r.status);const j=await r.json();sha=j.sha;const c=JSON.parse(ub64(j.content));if(c.version!==1)throw Error('إصدار محتوى غير مدعوم');data=normalize(c);}
+ loaded=true;$('extrasSave').disabled=false;paint();status('جاهز للتعديل');
+ }catch(e){paint();status('تعذر تحميل المحتوى: '+e.message);}
+}
+$('extrasTabs').onclick=e=>{const b=e.target.closest('button[data-section]');if(!b||pending)return;section=b.dataset.section;paint();};
+$('extrasReload').onclick=()=>reload();
+$('extrasPreset').onclick=()=>{if(!loaded||pending){status('حمّل المحتوى أولاً');return;}
+ const ids=new Set(data.reciters.map(x=>x.id));data.reciters.push(...clone(seed.reciters).filter(x=>!ids.has(x.id)));data.reciters.forEach(r=>r.surahUrls=r.surahUrls||{});
+ seed.prayerReadings.forEach(p=>{const target=data.prayerReadings.find(x=>x.key===p.key);if(!target.readings.length)target.readings=clone(p.readings);});
+ const kids=new Set(data.knowledge.map(x=>x.id));data.knowledge.push(...clone(seed.knowledge).filter(x=>!kids.has(x.id)));if(!data.generalNote)data.generalNote=seed.generalNote;changed();paint();
+};
+$('extrasSave').onclick=async()=>{if(!loaded||pending)return;const b=$('extrasSave');b.disabled=true;pending=true;$('extrasReload').disabled=true;try{const out=validate();const r=await api('content.json',{method:'PUT',body:JSON.stringify({message:'نشر محتوى القرآن والتعقيبات والمعارف',content:b64u(JSON.stringify(out,null,2)),sha:sha||undefined,branch:cfg.branch})});if(!r.ok)throw Error('GitHub '+r.status+(r.status===409||r.status===422?'؛ تغيّر الملف عن بعد، أعد تحميله أولاً':''));sha=(await r.json()).content.sha;data=normalize(out);dirty=false;paint();status('✓ تم النشر في المتجر؛ يظهر في التطبيق الداعم عند المزامنة.');}catch(e){status('لم يُنشر: '+e.message);}finally{pending=false;b.disabled=false;$('extrasReload').disabled=false;}};
+$('extrasAdhan').onclick=async()=>{if(pending||!confirm('إضافة الأصوات الأربعة إلى الأصوات الحالية دون حذفها؟'))return;const b=$('extrasAdhan');b.disabled=true;try{await loadV();const ids=new Set(vcat.adhan.map(x=>x.id));const fresh=adhanSeeds.filter(x=>!ids.has(x.id));if(!fresh.length){status('الأصوات الأربعة موجودة مسبقاً');return;}vcat.adhan.push(...fresh);await saveV('إضافة أصوات الأذان المرخّصة');renderV();status('تم حفظ '+fresh.length+' أصوات جديدة');}catch(e){status('لم تُحفظ الأصوات: '+e.message);try{await loadV();renderV();}catch(_){}}finally{b.disabled=false;}};
+const previous=$('connect').onclick;$('connect').onclick=async()=>{await previous();if($('setup').classList.contains('done')){$('extrasCard').hidden=false;await reload(true);}};
+})();
+
 if(localStorage.getItem('store657-token')&&localStorage.getItem('store657-owner'))setTimeout(()=>$('connect').click(),50);
 $('copyurl').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText($('appurlv').textContent);$('copyurl').textContent='انسخ ✓';};
 const drop=$('drop');drop.onclick=()=>$('files').click();$('files').onchange=e=>addFiles(e.target.files);
@@ -331,3 +464,4 @@ $('publish').onclick=async()=>{const btn=$('publish');btn.disabled=true;$('log')
 </script>
 </body>
 </html>
+
