@@ -79,6 +79,177 @@
       "credit": "سليم مؤذن‌زاده — ستاد اقامه نماز",
       "sourcePage": "https://namaz.ir/",
       "sourceType": "external-official-download"
+    },
+    {
+      "id": "adhan-shiavoice-Rg5G7",
+      "name": "علي فاني (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-Rg5G7",
+      "sourcePage": "https://shiamedia.com/play-Rg5G7",
+      "credit": "علي فاني / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-ga6wt",
+      "name": "إسماعيل الجزيري (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-ga6wt",
+      "sourcePage": "https://shiamedia.com/play-ga6wt",
+      "credit": "اسماعيل الجزيري / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-Stzrd",
+      "name": "السيد محمد عيسى بلوط (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-Stzrd",
+      "sourcePage": "https://shiamedia.com/play-Stzrd",
+      "credit": "السيد محمد عيسى بلوط / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-pxKYe",
+      "name": "فريد النجفي (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-pxKYe",
+      "sourcePage": "https://shiamedia.com/play-pxKYe",
+      "credit": "فريد النجفي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-tDaZF",
+      "name": "أبو مهند الدراجي (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-tDaZF",
+      "sourcePage": "https://shiamedia.com/play-tDaZF",
+      "credit": "ابو مهند الدراجي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-KNYob",
+      "name": "بلاسم جليل (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-KNYob",
+      "sourcePage": "https://shiamedia.com/play-KNYob",
+      "credit": "بلاسم جليل / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-9gMOX",
+      "name": "السيد هاني الموسوي (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-9gMOX",
+      "sourcePage": "https://shiamedia.com/play-9gMOX",
+      "credit": "السيد هاني الموسوي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-9FWw3",
+      "name": "الشيخ أحمد النجفي (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-9FWw3",
+      "sourcePage": "https://shiamedia.com/play-9FWw3",
+      "credit": "الشيخ أحمد النجفي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-vO39O",
+      "name": "كريم منصوري (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-vO39O",
+      "sourcePage": "https://shiamedia.com/play-vO39O",
+      "credit": "كريم منصوري / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-beyzx",
+      "name": "حسين العريان (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-beyzx",
+      "sourcePage": "https://shiamedia.com/play-beyzx",
+      "credit": "حسين العريان / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-EhBAk",
+      "name": "نزار القطري — التسجيل الأول (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-EhBAk",
+      "sourcePage": "https://shiamedia.com/play-EhBAk",
+      "credit": "نزار القطري / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-PywJt",
+      "name": "نزار القطري — التسجيل الثاني (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-PywJt",
+      "sourcePage": "https://shiamedia.com/play-PywJt",
+      "credit": "نزار القطري / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-gypWd",
+      "name": "سعيد طوسي — مقام الرست (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-gypWd",
+      "sourcePage": "https://shiamedia.com/play-gypWd",
+      "credit": "سعيد طوسي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-JFFgY",
+      "name": "سعيد طوسي — تسجيل ١ (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-JFFgY",
+      "sourcePage": "https://shiamedia.com/play-JFFgY",
+      "credit": "سعيد طوسي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-Ly7xW",
+      "name": "سعيد طوسي — الحجاز ١ (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-Ly7xW",
+      "sourcePage": "https://shiamedia.com/play-Ly7xW",
+      "credit": "سعيد طوسي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-a6iP9",
+      "name": "سعيد طوسي — الحجاز ٢ (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-a6iP9",
+      "sourcePage": "https://shiamedia.com/play-a6iP9",
+      "credit": "سعيد طوسي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-jneb7",
+      "name": "سعيد طوسي — الحجاز ٣ (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-jneb7",
+      "sourcePage": "https://shiamedia.com/play-jneb7",
+      "credit": "سعيد طوسي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-pJIqv",
+      "name": "سعيد طوسي — مقام الكرد (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-pJIqv",
+      "sourcePage": "https://shiamedia.com/play-pJIqv",
+      "credit": "سعيد طوسي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-klW6J",
+      "name": "سعيد طوسي — تسجيل ٢ (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-klW6J",
+      "sourcePage": "https://shiamedia.com/play-klW6J",
+      "credit": "سعيد طوسي / صوت الشيعة",
+      "sourceType": "external-public-stream"
     }
   ],
   "recordings": [
