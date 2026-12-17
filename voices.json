@@ -2527,6 +2527,177 @@
       "sourcePage": "https://shiamedia.com/play-faoZI",
       "credit": "مهدي سماواتي / صوت الشيعة",
       "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-eqbbh",
+      "item": "nudba",
+      "name": "دعاء الندبة — باسم الكربلائي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-eqbbh",
+      "sourcePage": "https://shiamedia.com/play-eqbbh",
+      "credit": "باسم الكربلائي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-xznh9",
+      "item": "nudba",
+      "name": "دعاء الندبة — السيد وليد المزيدي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-xznh9",
+      "sourcePage": "https://shiamedia.com/play-xznh9",
+      "credit": "السيد وليد المزيدي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-thhsz",
+      "item": "nudba",
+      "name": "دعاء الندبة — محمد باقر النجفى (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-thhsz",
+      "sourcePage": "https://shiamedia.com/play-thhsz",
+      "credit": "محمد باقر النجفى / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-h4xq1",
+      "item": "nudba",
+      "name": "دعاء الندبة — الشيخ محمد الدماوندي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-h4xq1",
+      "sourcePage": "https://shiamedia.com/play-h4xq1",
+      "credit": "الشيخ محمد الدماوندي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-dfm4b",
+      "item": "munajat-ali",
+      "name": "مناجاة أمير المؤمنين (ع) — دعاء الأمان — حسين غريب (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-dfm4b",
+      "sourcePage": "https://shiamedia.com/play-dfm4b",
+      "credit": "حسين غريب / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-7rxw4",
+      "item": "munajat-ali",
+      "name": "مناجاة أمير المؤمنين (ع) — دعاء الأمان — الشيخ فاضل المالكي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-7rxw4",
+      "sourcePage": "https://shiamedia.com/play-7rxw4",
+      "credit": "الشيخ فاضل المالكي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-f2pdb",
+      "item": "munajat-ali",
+      "name": "مناجاة أمير المؤمنين (ع) — دعاء الأمان — الشيخ باقر المقدسي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-f2pdb",
+      "sourcePage": "https://shiamedia.com/play-f2pdb",
+      "credit": "الشيخ باقر المقدسي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-Z4GXe",
+      "item": "munajat-ali",
+      "name": "مناجاة أمير المؤمنين (ع) — دعاء الأمان — مهدي سماواتي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-Z4GXe",
+      "sourcePage": "https://shiamedia.com/play-Z4GXe",
+      "credit": "مهدي سماواتي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-qn4tk",
+      "item": "munajat-ali",
+      "name": "مناجاة أمير المؤمنين (ع) — دعاء الأمان — الشيخ حبيب الكاظمي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-qn4tk",
+      "sourcePage": "https://shiamedia.com/play-qn4tk",
+      "credit": "الشيخ حبيب الكاظمي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-lPFif",
+      "item": "munajat-ali",
+      "name": "مناجاة أمير المؤمنين (ع) — دعاء الأمان — عامر الكاظمي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-lPFif",
+      "sourcePage": "https://shiamedia.com/play-lPFif",
+      "credit": "عامر الكاظمي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-61nu7",
+      "item": "z-ali",
+      "name": "زيارة أمين الله — الحاج ميثم كاظم (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-61nu7",
+      "sourcePage": "https://shiamedia.com/play-61nu7",
+      "credit": "الحاج ميثم كاظم / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-hv553",
+      "item": "z-ali",
+      "name": "زيارة أمين الله — السيد وليد المزيدي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-hv553",
+      "sourcePage": "https://shiamedia.com/play-hv553",
+      "credit": "السيد وليد المزيدي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-b313c",
+      "item": "z-ali",
+      "name": "زيارة أمين الله — أبو بشير النجفي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-b313c",
+      "sourcePage": "https://shiamedia.com/play-b313c",
+      "credit": "أبو بشير النجفي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-JfIlY",
+      "item": "z-ali",
+      "name": "زيارة أمين الله — مهدي سماواتي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-JfIlY",
+      "sourcePage": "https://shiamedia.com/play-JfIlY",
+      "credit": "مهدي سماواتي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-fpt1q",
+      "item": "z-ali",
+      "name": "زيارة أمين الله — الشيخ عبدالرضا معاش (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-fpt1q",
+      "sourcePage": "https://shiamedia.com/play-fpt1q",
+      "credit": "الشيخ عبدالرضا معاش / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-5v1x7",
+      "item": "z-zahra",
+      "name": "زيارة فاطمة الزهراء (ع) — الحاج ميثم كاظم (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-5v1x7",
+      "sourcePage": "https://shiamedia.com/play-5v1x7",
+      "credit": "الحاج ميثم كاظم / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-kbxxf",
+      "item": "z-zahra",
+      "name": "زيارة فاطمة الزهراء (ع) — السيد علي شبر (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-kbxxf",
+      "sourcePage": "https://shiamedia.com/play-kbxxf",
+      "credit": "السيد علي شبر / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-at5ed",
+      "item": "z-zahra",
+      "name": "زيارة فاطمة الزهراء (ع) — السيد وليد المزيدي (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-at5ed",
+      "sourcePage": "https://shiamedia.com/play-at5ed",
+      "credit": "السيد وليد المزيدي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "duas-org-sahifa-009",
+      "item": "sahifa9",
+      "name": "دعاء الاشتياق إلى المغفرة — تسجيل الصحيفة السجادية (Duas.org)",
+      "file": "https://mp3.duas.org/Sahifa%20Sajjadia/SS009.mp3",
+      "sourcePage": "https://www.duas.org/sajjadiya.htm",
+      "credit": "Duas.org",
+      "sourceType": "external-public-stream"
     }
   ]
 }
