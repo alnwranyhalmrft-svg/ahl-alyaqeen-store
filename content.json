@@ -10,7 +10,12 @@
       "source": "https://mp3quran.org/eng/peshawa/downloads",
       "license": "متاح من مكتبة القرآن الصوتية وفق شروطها",
       "licenseUrl": "https://mp3quran.net/",
-      "surahUrls": {}
+      "surahUrls": {},
+      "ayahUrlTemplate": "https://cdn.mualim.app/peshawa-qadir-al-kurdi-murattal/{surah}/{surah}{ayah}.opus",
+      "ayahAudioFormat": "audio/ogg; codecs=opus",
+      "ayahSource": "https://huggingface.co/datasets/zaibihassan/Quranic-Recitation-Data",
+      "ayahLicense": "Apache-2.0 (dataset)",
+      "ayahCredit": "Peshawa Qadir al-Kurdi (Murattal) / zaibihassan, Quranic-Recitation-Data"
     }
   ],
   "prayerReadings": [
