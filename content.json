@@ -16,6 +16,102 @@
       "ayahSource": "https://huggingface.co/datasets/zaibihassan/Quranic-Recitation-Data",
       "ayahLicense": "Apache-2.0 (dataset)",
       "ayahCredit": "Peshawa Qadir al-Kurdi (Murattal) / zaibihassan, Quranic-Recitation-Data"
+    },
+    {
+      "id": "ahmed-neana",
+      "name": "أحمد نعينع",
+      "folder": null,
+      "surahCount": 114,
+      "surahUrls": {},
+      "ayahUrlTemplate": "https://everyayah.com/data/Ahmed_Neana_128kbps/{surah}{ayah}.mp3",
+      "ayahAudioFormat": "audio/mpeg",
+      "ayahSource": "https://everyayah.com/data/Ahmed_Neana_128kbps/",
+      "ayahCredit": "أحمد نعينع / EveryAyah",
+      "source": "https://everyayah.com/data/Ahmed_Neana_128kbps/"
+    },
+    {
+      "id": "ali-jaber",
+      "name": "علي جابر",
+      "folder": null,
+      "surahCount": 114,
+      "surahUrls": {},
+      "ayahUrlTemplate": "https://everyayah.com/data/Ali_Jaber_64kbps/{surah}{ayah}.mp3",
+      "ayahAudioFormat": "audio/mpeg",
+      "ayahSource": "https://everyayah.com/data/Ali_Jaber_64kbps/",
+      "ayahCredit": "علي جابر / EveryAyah",
+      "source": "https://everyayah.com/data/Ali_Jaber_64kbps/"
+    },
+    {
+      "id": "saad-ghamdi",
+      "name": "سعد الغامدي",
+      "folder": null,
+      "surahCount": 114,
+      "surahUrls": {},
+      "ayahUrlTemplate": "https://everyayah.com/data/Ghamadi_40kbps/{surah}{ayah}.mp3",
+      "ayahAudioFormat": "audio/mpeg",
+      "ayahSource": "https://everyayah.com/data/Ghamadi_40kbps/",
+      "ayahCredit": "سعد الغامدي / EveryAyah",
+      "source": "https://everyayah.com/data/Ghamadi_40kbps/"
+    },
+    {
+      "id": "ali-hudhaify",
+      "name": "علي الحذيفي",
+      "folder": null,
+      "surahCount": 114,
+      "surahUrls": {},
+      "ayahUrlTemplate": "https://everyayah.com/data/Hudhaify_128kbps/{surah}{ayah}.mp3",
+      "ayahAudioFormat": "audio/mpeg",
+      "ayahSource": "https://everyayah.com/data/Hudhaify_128kbps/",
+      "ayahCredit": "علي الحذيفي / EveryAyah",
+      "source": "https://everyayah.com/data/Hudhaify_128kbps/"
+    },
+    {
+      "id": "mohammad-tablaway",
+      "name": "محمد محمود الطبلاوي",
+      "folder": null,
+      "surahCount": 114,
+      "surahUrls": {},
+      "ayahUrlTemplate": "https://everyayah.com/data/Mohammad_al_Tablaway_128kbps/{surah}{ayah}.mp3",
+      "ayahAudioFormat": "audio/mpeg",
+      "ayahSource": "https://everyayah.com/data/Mohammad_al_Tablaway_128kbps/",
+      "ayahCredit": "محمد محمود الطبلاوي / EveryAyah",
+      "source": "https://everyayah.com/data/Mohammad_al_Tablaway_128kbps/"
+    },
+    {
+      "id": "muhammad-ayyoub",
+      "name": "محمد أيوب",
+      "folder": null,
+      "surahCount": 114,
+      "surahUrls": {},
+      "ayahUrlTemplate": "https://everyayah.com/data/Muhammad_Ayyoub_128kbps/{surah}{ayah}.mp3",
+      "ayahAudioFormat": "audio/mpeg",
+      "ayahSource": "https://everyayah.com/data/Muhammad_Ayyoub_128kbps/",
+      "ayahCredit": "محمد أيوب / EveryAyah",
+      "source": "https://everyayah.com/data/Muhammad_Ayyoub_128kbps/"
+    },
+    {
+      "id": "nasser-qatami",
+      "name": "ناصر القطامي",
+      "folder": null,
+      "surahCount": 114,
+      "surahUrls": {},
+      "ayahUrlTemplate": "https://everyayah.com/data/Nasser_Alqatami_128kbps/{surah}{ayah}.mp3",
+      "ayahAudioFormat": "audio/mpeg",
+      "ayahSource": "https://everyayah.com/data/Nasser_Alqatami_128kbps/",
+      "ayahCredit": "ناصر القطامي / EveryAyah",
+      "source": "https://everyayah.com/data/Nasser_Alqatami_128kbps/"
+    },
+    {
+      "id": "yasser-dosari",
+      "name": "ياسر الدوسري",
+      "folder": null,
+      "surahCount": 114,
+      "surahUrls": {},
+      "ayahUrlTemplate": "https://everyayah.com/data/Yasser_Ad-Dussary_128kbps/{surah}{ayah}.mp3",
+      "ayahAudioFormat": "audio/mpeg",
+      "ayahSource": "https://everyayah.com/data/Yasser_Ad-Dussary_128kbps/",
+      "ayahCredit": "ياسر الدوسري / EveryAyah",
+      "source": "https://everyayah.com/data/Yasser_Ad-Dussary_128kbps/"
     }
   ],
   "prayerReadings": [
