@@ -72,12 +72,12 @@
         }
       },
       "effect": {
-        "kind": "glow",
-        "color": "#D4B0FF",
-        "intensity": 18,
-        "x": 83,
-        "y": 82,
-        "speed": 4
+        "kind": "pulse",
+        "color": "#D8B3FF",
+        "intensity": 26,
+        "x": 23,
+        "y": 36,
+        "speed": 5
       },
       "caption": "اللهم صلِّ على محمد وآل محمد"
     },
@@ -151,12 +151,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#FF4446",
-        "intensity": 18,
-        "x": 75,
-        "y": 80,
-        "speed": 4
+        "kind": "pulse",
+        "color": "#D11E32",
+        "intensity": 17,
+        "x": 18,
+        "y": 35,
+        "speed": 6
       }
     },
     {
@@ -229,12 +229,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#FFD69B",
-        "intensity": 18,
-        "x": 76,
-        "y": 82,
-        "speed": 4
+        "kind": "shimmer",
+        "color": "#FFD6A1",
+        "intensity": 20,
+        "x": 35,
+        "y": 42,
+        "speed": 6
       }
     },
     {
@@ -307,12 +307,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#FFD48C",
-        "intensity": 18,
-        "x": 72,
-        "y": 82,
-        "speed": 4
+        "kind": "pulse",
+        "color": "#FFC36D",
+        "intensity": 26,
+        "x": 24,
+        "y": 48,
+        "speed": 5
       }
     },
     {
@@ -385,12 +385,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#FFCA65",
-        "intensity": 18,
-        "x": 77,
-        "y": 80,
-        "speed": 4
+        "kind": "pulse",
+        "color": "#FFC767",
+        "intensity": 23,
+        "x": 36,
+        "y": 60,
+        "speed": 6
       }
     },
     {
@@ -463,12 +463,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#713B8B",
-        "intensity": 18,
-        "x": 72,
-        "y": 81,
-        "speed": 4
+        "kind": "shimmer",
+        "color": "#F2D9FF",
+        "intensity": 15,
+        "x": 29,
+        "y": 30,
+        "speed": 7
       }
     },
     {
@@ -541,12 +541,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#FFE4B6",
-        "intensity": 18,
-        "x": 73,
-        "y": 80,
-        "speed": 4
+        "kind": "shimmer",
+        "color": "#FFD19B",
+        "intensity": 15,
+        "x": 29,
+        "y": 74,
+        "speed": 7
       }
     },
     {
@@ -619,12 +619,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#FFD0A1",
-        "intensity": 18,
-        "x": 76,
-        "y": 81,
-        "speed": 4
+        "kind": "pulse",
+        "color": "#FFD28B",
+        "intensity": 23,
+        "x": 29,
+        "y": 37,
+        "speed": 6
       }
     },
     {
@@ -697,11 +697,11 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#F5D08C",
-        "intensity": 18,
-        "x": 73,
-        "y": 81,
+        "kind": "pulse",
+        "color": "#FFD287",
+        "intensity": 32,
+        "x": 18,
+        "y": 54,
         "speed": 4
       }
     },
@@ -776,11 +776,11 @@
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
         "kind": "glow",
-        "color": "#155D3C",
-        "intensity": 18,
-        "x": 75,
-        "y": 82,
-        "speed": 4
+        "color": "#FFD49D",
+        "intensity": 15,
+        "x": 21,
+        "y": 58,
+        "speed": 6
       }
     },
     {
@@ -853,11 +853,11 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#9DE8FF",
-        "intensity": 18,
-        "x": 26,
-        "y": 52,
+        "kind": "shimmer",
+        "color": "#62CEFF",
+        "intensity": 26,
+        "x": 43,
+        "y": 36,
         "speed": 4
       }
     },
@@ -931,12 +931,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#E9C27D",
-        "intensity": 18,
-        "x": 72,
-        "y": 77,
-        "speed": 4
+        "kind": "shimmer",
+        "color": "#F8D88E",
+        "intensity": 17,
+        "x": 27,
+        "y": 22,
+        "speed": 7
       }
     },
     {
@@ -1009,12 +1009,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#F9D999",
-        "intensity": 18,
-        "x": 70,
-        "y": 83,
-        "speed": 4
+        "kind": "shimmer",
+        "color": "#FFDA89",
+        "intensity": 25,
+        "x": 18,
+        "y": 49,
+        "speed": 6
       }
     },
     {
@@ -1088,11 +1088,11 @@
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
         "kind": "glow",
-        "color": "#F6D383",
+        "color": "#F9DC92",
         "intensity": 18,
-        "x": 85,
-        "y": 47,
-        "speed": 4
+        "x": 48,
+        "y": 25,
+        "speed": 6
       }
     },
     {
@@ -1166,11 +1166,11 @@
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
         "kind": "glow",
-        "color": "#66512B",
-        "intensity": 18,
-        "x": 23,
-        "y": 50,
-        "speed": 4
+        "color": "#FFE8B4",
+        "intensity": 12,
+        "x": 46,
+        "y": 33,
+        "speed": 7
       }
     },
     {
@@ -1243,12 +1243,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#EBD390",
-        "intensity": 18,
-        "x": 73,
-        "y": 82,
-        "speed": 4
+        "kind": "pulse",
+        "color": "#F3C76B",
+        "intensity": 17,
+        "x": 13,
+        "y": 50,
+        "speed": 6
       }
     },
     {
@@ -1321,12 +1321,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#F3C37F",
-        "intensity": 18,
-        "x": 23,
-        "y": 75,
-        "speed": 4
+        "kind": "pulse",
+        "color": "#FFBB68",
+        "intensity": 23,
+        "x": 14,
+        "y": 47,
+        "speed": 5
       }
     },
     {
@@ -1399,12 +1399,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#C3FA89",
-        "intensity": 18,
-        "x": 75,
-        "y": 78,
-        "speed": 4
+        "kind": "pulse",
+        "color": "#A5FF88",
+        "intensity": 26,
+        "x": 24,
+        "y": 46,
+        "speed": 5
       }
     },
     {
@@ -1477,12 +1477,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#87E7EF",
-        "intensity": 18,
-        "x": 73,
-        "y": 78,
-        "speed": 4
+        "kind": "shimmer",
+        "color": "#6DE9F6",
+        "intensity": 22,
+        "x": 25,
+        "y": 40,
+        "speed": 5
       }
     },
     {
@@ -1555,12 +1555,12 @@
       },
       "caption": "اللهم صلِّ على محمد وآل محمد",
       "effect": {
-        "kind": "glow",
-        "color": "#FFD792",
-        "intensity": 18,
-        "x": 74,
-        "y": 81,
-        "speed": 4
+        "kind": "pulse",
+        "color": "#FFCF7D",
+        "intensity": 25,
+        "x": 24,
+        "y": 49,
+        "speed": 6
       }
     }
   ]
