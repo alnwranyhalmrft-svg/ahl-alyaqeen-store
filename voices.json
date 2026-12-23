@@ -2698,6 +2698,33 @@
       "sourcePage": "https://www.duas.org/sajjadiya.htm",
       "credit": "Duas.org",
       "sourceType": "external-public-stream"
+    },
+    {
+      "id": "rafed-jihad-alhaddad-tawassul",
+      "item": "tawassul",
+      "name": "دعاء التوسل — جهاد الحداد (رافد)",
+      "file": "https://static.rafed.net/MP3Files/doaa/adeeye/tawasul/jahad-alhadad.mp3",
+      "sourcePage": "https://rafed.net/media/audio/130066",
+      "credit": "جهاد الحداد / شبكة رافد",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "rafed-jihad-alhaddad-sabah",
+      "item": "sabah",
+      "name": "دعاء الصباح — جهاد الحداد (رافد)",
+      "file": "https://static.rafed.net/MP3Files/doaa/adeeye/alsabah/jahad-alhadad.mp3",
+      "sourcePage": "https://rafed.net/media/audio/135623",
+      "credit": "جهاد الحداد / شبكة رافد",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "rafed-jihad-alhaddad-ahd",
+      "item": "ahd",
+      "name": "دعاء العهد — جهاد الحداد (رافد)",
+      "file": "https://static.rafed.net/MP3Files/doaa/adeeye/ahd/jahad-alhadad.mp3",
+      "sourcePage": "https://rafed.net/media/audio/135457",
+      "credit": "جهاد الحداد / شبكة رافد",
+      "sourceType": "external-public-stream"
     }
   ]
 }
