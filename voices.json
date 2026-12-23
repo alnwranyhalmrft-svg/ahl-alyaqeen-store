@@ -250,6 +250,69 @@
       "sourcePage": "https://shiamedia.com/play-klW6J",
       "credit": "سعيد طوسي / صوت الشيعة",
       "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-UKMYP",
+      "name": "جليل الكربلائي (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-UKMYP",
+      "sourcePage": "https://shiamedia.com/play-UKMYP",
+      "credit": "جليل الكربلائي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-K5IAY",
+      "name": "مهدي صدقي (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-K5IAY",
+      "sourcePage": "https://shiamedia.com/play-K5IAY",
+      "credit": "مهدي صدقي / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-4YJrg",
+      "name": "الشيخ ميثم التمار — مقام الرست (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-4YJrg",
+      "sourcePage": "https://shiamedia.com/play-4YJrg",
+      "credit": "الشيخ ميثم التمار / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-rBs5V",
+      "name": "الشيخ ميثم التمار — مقام الحجاز (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-rBs5V",
+      "sourcePage": "https://shiamedia.com/play-rBs5V",
+      "credit": "الشيخ ميثم التمار / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-gAHIp",
+      "name": "الشيخ رافع العامري (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-gAHIp",
+      "sourcePage": "https://shiamedia.com/play-gAHIp",
+      "credit": "الشيخ رافع العامري / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-89wq4",
+      "name": "الشيخ حامد الحساني (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-89wq4",
+      "sourcePage": "https://shiamedia.com/play-89wq4",
+      "credit": "الشيخ حامد الحساني / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "adhan-shiavoice-c4E5e",
+      "name": "نبيل البصري (صوت الشيعة)",
+      "madhab": "shia",
+      "file": "https://shiamedia.com/stream-c4E5e",
+      "sourcePage": "https://shiamedia.com/play-c4E5e",
+      "credit": "نبيل البصري / صوت الشيعة",
+      "sourceType": "external-public-stream"
     }
   ],
   "recordings": [
@@ -2724,6 +2787,33 @@
       "file": "https://static.rafed.net/MP3Files/doaa/adeeye/ahd/jahad-alhadad.mp3",
       "sourcePage": "https://rafed.net/media/audio/135457",
       "credit": "جهاد الحداد / شبكة رافد",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-jihad-UmXce",
+      "item": "z-warith",
+      "name": "زيارة وارث — جهاد الحداد (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-UmXce",
+      "sourcePage": "https://shiamedia.com/play-UmXce",
+      "credit": "جهاد الحداد / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-jihad-JztSy",
+      "item": "abu_hamza",
+      "name": "دعاء أبي حمزة الثمالي — جهاد الحداد (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-JztSy",
+      "sourcePage": "https://shiamedia.com/play-JztSy",
+      "credit": "جهاد الحداد / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-jihad-chRm4",
+      "item": "iftitah",
+      "name": "دعاء الافتتاح — جهاد الحداد (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-chRm4",
+      "sourcePage": "https://shiamedia.com/play-chRm4",
+      "credit": "جهاد الحداد / صوت الشيعة",
       "sourceType": "external-public-stream"
     }
   ]
