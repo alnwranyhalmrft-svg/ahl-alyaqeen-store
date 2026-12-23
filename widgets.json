@@ -1,18 +1,1567 @@
 {
- "version": 1,
- "themes": [
-  {
-   "id": "r_my03wfqqah9",
-   "name": "محرم",
-   "file": "widgets/r_my03wfqqah9.jpg",
-   "fallback": "#3A1E52",
-   "accent": "#F4D38A",
-   "ink": "#FFFFFF",
-   "layout": "strip",
-   "months": [
-    1
-   ],
-   "added": "2026-12-23"
-  }
- ]
+  "version": 1,
+  "themes": [
+    {
+      "id": "r_my03wfqqah9",
+      "name": "محرم",
+      "file": "widgets/r_my03wfqqah9.jpg",
+      "fallback": "#3A1E52",
+      "accent": "#F4D38A",
+      "ink": "#FFFFFF",
+      "layout": "strip",
+      "months": [
+        1
+      ],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 50,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 76,
+          "y": 33,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 76,
+          "y": 49,
+          "size": 10,
+          "width": 48,
+          "color": "#D4B0FF",
+          "visible": true
+        },
+        "countdown": {
+          "x": 83,
+          "y": 82,
+          "size": 5.1,
+          "width": 40,
+          "color": "#D4B0FF",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "effect": {
+        "kind": "glow",
+        "color": "#D4B0FF",
+        "intensity": 18,
+        "x": 83,
+        "y": 82,
+        "speed": 4
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد"
+    },
+    {
+      "id": "r_design0120261223",
+      "name": "راية كربلاء",
+      "file": "widgets/r_design0120261223.jpg",
+      "fallback": "#190A12",
+      "accent": "#FF4446",
+      "ink": "#FFFFFF",
+      "layout": "strip",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 73,
+          "y": 25,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 75,
+          "y": 42,
+          "size": 10,
+          "width": 48,
+          "color": "#FF4446",
+          "visible": true
+        },
+        "countdown": {
+          "x": 75,
+          "y": 80,
+          "size": 5.1,
+          "width": 40,
+          "color": "#FF4446",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#FF4446",
+        "intensity": 18,
+        "x": 75,
+        "y": 80,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design0220261223",
+      "name": "ساعة النحاس",
+      "file": "widgets/r_design0220261223.jpg",
+      "fallback": "#2D1508",
+      "accent": "#FFD69B",
+      "ink": "#321909",
+      "layout": "analog",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#321909",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#321909",
+          "visible": true
+        },
+        "prayer": {
+          "x": 76,
+          "y": 32,
+          "size": 5,
+          "width": 45,
+          "color": "#321909",
+          "visible": true
+        },
+        "time": {
+          "x": 76,
+          "y": 48,
+          "size": 10,
+          "width": 48,
+          "color": "#FFD69B",
+          "visible": true
+        },
+        "countdown": {
+          "x": 76,
+          "y": 82,
+          "size": 5.1,
+          "width": 40,
+          "color": "#FFD69B",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#321909",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#321909",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#FFD69B",
+        "intensity": 18,
+        "x": 76,
+        "y": 82,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design0320261223",
+      "name": "وهج عاشوراء",
+      "file": "widgets/r_design0320261223.jpg",
+      "fallback": "#3A0B09",
+      "accent": "#FFD48C",
+      "ink": "#FFFFFF",
+      "layout": "heritage",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 72,
+          "y": 31,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 72,
+          "y": 48,
+          "size": 10,
+          "width": 48,
+          "color": "#FFD48C",
+          "visible": true
+        },
+        "countdown": {
+          "x": 72,
+          "y": 82,
+          "size": 5.1,
+          "width": 40,
+          "color": "#FFD48C",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#FFD48C",
+        "intensity": 18,
+        "x": 72,
+        "y": 82,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design0420261223",
+      "name": "أفق الغروب",
+      "file": "widgets/r_design0420261223.jpg",
+      "fallback": "#10233F",
+      "accent": "#FFCA65",
+      "ink": "#FFFFFF",
+      "layout": "arc",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 77,
+          "y": 9,
+          "size": 3.5,
+          "width": 24,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 48,
+          "y": 10,
+          "size": 3.5,
+          "width": 26,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 77,
+          "y": 37,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 77,
+          "y": 56,
+          "size": 10,
+          "width": 48,
+          "color": "#FFCA65",
+          "visible": true
+        },
+        "countdown": {
+          "x": 77,
+          "y": 80,
+          "size": 5.1,
+          "width": 40,
+          "color": "#FFCA65",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#FFCA65",
+        "intensity": 18,
+        "x": 77,
+        "y": 80,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design0520261223",
+      "name": "اللؤلؤ الأبيض",
+      "file": "widgets/r_design0520261223.jpg",
+      "fallback": "#F2EBF7",
+      "accent": "#713B8B",
+      "ink": "#3B254B",
+      "layout": "strip",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#3B254B",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#3B254B",
+          "visible": true
+        },
+        "prayer": {
+          "x": 72,
+          "y": 28,
+          "size": 5,
+          "width": 45,
+          "color": "#3B254B",
+          "visible": true
+        },
+        "time": {
+          "x": 72,
+          "y": 48,
+          "size": 10,
+          "width": 48,
+          "color": "#713B8B",
+          "visible": true
+        },
+        "countdown": {
+          "x": 72,
+          "y": 81,
+          "size": 5.1,
+          "width": 40,
+          "color": "#713B8B",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#3B254B",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#3B254B",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#713B8B",
+        "intensity": 18,
+        "x": 72,
+        "y": 81,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design0620261223",
+      "name": "ضفاف بغداد",
+      "file": "widgets/r_design0620261223.jpg",
+      "fallback": "#314254",
+      "accent": "#FFE4B6",
+      "ink": "#FFFFFF",
+      "layout": "horizon",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 73,
+          "y": 26,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 73,
+          "y": 50,
+          "size": 10,
+          "width": 48,
+          "color": "#FFE4B6",
+          "visible": true
+        },
+        "countdown": {
+          "x": 73,
+          "y": 80,
+          "size": 5.1,
+          "width": 40,
+          "color": "#FFE4B6",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#FFE4B6",
+        "intensity": 18,
+        "x": 73,
+        "y": 80,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design0720261223",
+      "name": "غروب المرقد",
+      "file": "widgets/r_design0720261223.jpg",
+      "fallback": "#361D2E",
+      "accent": "#FFD0A1",
+      "ink": "#FFFFFF",
+      "layout": "heritage",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 76,
+          "y": 32,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 76,
+          "y": 51,
+          "size": 10,
+          "width": 48,
+          "color": "#FFD0A1",
+          "visible": true
+        },
+        "countdown": {
+          "x": 76,
+          "y": 81,
+          "size": 5.1,
+          "width": 40,
+          "color": "#FFD0A1",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#FFD0A1",
+        "intensity": 18,
+        "x": 76,
+        "y": 81,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design0820261223",
+      "name": "فانوس الليل",
+      "file": "widgets/r_design0820261223.jpg",
+      "fallback": "#30113C",
+      "accent": "#F5D08C",
+      "ink": "#FFFFFF",
+      "layout": "heritage",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 73,
+          "y": 29,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 73,
+          "y": 50,
+          "size": 10,
+          "width": 48,
+          "color": "#F5D08C",
+          "visible": true
+        },
+        "countdown": {
+          "x": 73,
+          "y": 81,
+          "size": 5.1,
+          "width": 40,
+          "color": "#F5D08C",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#F5D08C",
+        "intensity": 18,
+        "x": 73,
+        "y": 81,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design0920261223",
+      "name": "المحراب العاجي",
+      "file": "widgets/r_design0920261223.jpg",
+      "fallback": "#EDF5E6",
+      "accent": "#155D3C",
+      "ink": "#194C40",
+      "layout": "strip",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#194C40",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#194C40",
+          "visible": true
+        },
+        "prayer": {
+          "x": 75,
+          "y": 30,
+          "size": 5,
+          "width": 45,
+          "color": "#194C40",
+          "visible": true
+        },
+        "time": {
+          "x": 75,
+          "y": 48,
+          "size": 10,
+          "width": 48,
+          "color": "#155D3C",
+          "visible": true
+        },
+        "countdown": {
+          "x": 75,
+          "y": 82,
+          "size": 5.1,
+          "width": 40,
+          "color": "#155D3C",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#194C40",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#194C40",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#155D3C",
+        "intensity": 18,
+        "x": 75,
+        "y": 82,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design1020261223",
+      "name": "الكريستال الأزرق",
+      "file": "widgets/r_design1020261223.jpg",
+      "fallback": "#051D3B",
+      "accent": "#9DE8FF",
+      "ink": "#FFFFFF",
+      "layout": "crystal",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 73,
+          "y": 29,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 73,
+          "y": 48,
+          "size": 10,
+          "width": 48,
+          "color": "#9DE8FF",
+          "visible": true
+        },
+        "countdown": {
+          "x": 26,
+          "y": 52,
+          "size": 5.1,
+          "width": 26,
+          "color": "#9DE8FF",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#9DE8FF",
+        "intensity": 18,
+        "x": 26,
+        "y": 52,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design1120261223",
+      "name": "الأسود الملكي",
+      "file": "widgets/r_design1120261223.jpg",
+      "fallback": "#11100F",
+      "accent": "#E9C27D",
+      "ink": "#FFFFFF",
+      "layout": "strip",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 72,
+          "y": 30,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 72,
+          "y": 49,
+          "size": 10,
+          "width": 48,
+          "color": "#E9C27D",
+          "visible": true
+        },
+        "countdown": {
+          "x": 72,
+          "y": 77,
+          "size": 5.1,
+          "width": 40,
+          "color": "#E9C27D",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#E9C27D",
+        "intensity": 18,
+        "x": 72,
+        "y": 77,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design1220261223",
+      "name": "ساعة الرمل الذهبية",
+      "file": "widgets/r_design1220261223.jpg",
+      "fallback": "#D6C09B",
+      "accent": "#F9D999",
+      "ink": "#15223A",
+      "layout": "heritage",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 77,
+          "y": 9,
+          "size": 3.5,
+          "width": 24,
+          "color": "#15223A",
+          "visible": true
+        },
+        "date": {
+          "x": 48,
+          "y": 10,
+          "size": 3.5,
+          "width": 26,
+          "color": "#15223A",
+          "visible": true
+        },
+        "prayer": {
+          "x": 70,
+          "y": 39,
+          "size": 5,
+          "width": 45,
+          "color": "#15223A",
+          "visible": true
+        },
+        "time": {
+          "x": 70,
+          "y": 57,
+          "size": 10,
+          "width": 48,
+          "color": "#15223A",
+          "visible": true
+        },
+        "countdown": {
+          "x": 70,
+          "y": 83,
+          "size": 5.1,
+          "width": 40,
+          "color": "#F9D999",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#15223A",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#15223A",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#F9D999",
+        "intensity": 18,
+        "x": 70,
+        "y": 83,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design1320261223",
+      "name": "البلاط الفيروزي",
+      "file": "widgets/r_design1320261223.jpg",
+      "fallback": "#093E48",
+      "accent": "#F6D383",
+      "ink": "#FFFFFF",
+      "layout": "center",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 85,
+          "y": 9,
+          "size": 3.5,
+          "width": 24,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 48,
+          "y": 10,
+          "size": 3.5,
+          "width": 26,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 45,
+          "y": 27,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 45,
+          "y": 48,
+          "size": 10,
+          "width": 48,
+          "color": "#F6D383",
+          "visible": true
+        },
+        "countdown": {
+          "x": 85,
+          "y": 47,
+          "size": 5.1,
+          "width": 40,
+          "color": "#F6D383",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#F6D383",
+        "intensity": 18,
+        "x": 85,
+        "y": 47,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design1420261223",
+      "name": "المخطوط العاجي",
+      "file": "widgets/r_design1420261223.jpg",
+      "fallback": "#F6E4BA",
+      "accent": "#66512B",
+      "ink": "#26384A",
+      "layout": "center",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 77,
+          "y": 9,
+          "size": 3.5,
+          "width": 24,
+          "color": "#26384A",
+          "visible": true
+        },
+        "date": {
+          "x": 48,
+          "y": 10,
+          "size": 3.5,
+          "width": 26,
+          "color": "#26384A",
+          "visible": true
+        },
+        "prayer": {
+          "x": 73,
+          "y": 36,
+          "size": 5,
+          "width": 45,
+          "color": "#26384A",
+          "visible": true
+        },
+        "time": {
+          "x": 73,
+          "y": 54,
+          "size": 10,
+          "width": 48,
+          "color": "#66512B",
+          "visible": true
+        },
+        "countdown": {
+          "x": 23,
+          "y": 50,
+          "size": 5.1,
+          "width": 26,
+          "color": "#66512B",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#26384A",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#26384A",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#66512B",
+        "intensity": 18,
+        "x": 23,
+        "y": 50,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design1520261223",
+      "name": "المحراب الزمردي",
+      "file": "widgets/r_design1520261223.jpg",
+      "fallback": "#092B20",
+      "accent": "#EBD390",
+      "ink": "#FFFFFF",
+      "layout": "heritage",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 73,
+          "y": 30,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 73,
+          "y": 50,
+          "size": 10,
+          "width": 48,
+          "color": "#EBD390",
+          "visible": true
+        },
+        "countdown": {
+          "x": 73,
+          "y": 82,
+          "size": 5.1,
+          "width": 40,
+          "color": "#EBD390",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#EBD390",
+        "intensity": 18,
+        "x": 73,
+        "y": 82,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design1620261223",
+      "name": "ساعة كلاسيكية",
+      "file": "widgets/r_design1620261223.jpg",
+      "fallback": "#29132B",
+      "accent": "#F3C37F",
+      "ink": "#FFFFFF",
+      "layout": "flip",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 77,
+          "y": 9,
+          "size": 3.5,
+          "width": 24,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 48,
+          "y": 10,
+          "size": 3.5,
+          "width": 26,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 74,
+          "y": 28,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 74,
+          "y": 69,
+          "size": 10,
+          "width": 48,
+          "color": "#F3C37F",
+          "visible": true
+        },
+        "countdown": {
+          "x": 23,
+          "y": 75,
+          "size": 5.1,
+          "width": 26,
+          "color": "#F3C37F",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#F3C37F",
+        "intensity": 18,
+        "x": 23,
+        "y": 75,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design1720261223",
+      "name": "المرقد الزمردي",
+      "file": "widgets/r_design1720261223.jpg",
+      "fallback": "#082C20",
+      "accent": "#C3FA89",
+      "ink": "#FFFFFF",
+      "layout": "strip",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 75,
+          "y": 32,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 75,
+          "y": 50,
+          "size": 10,
+          "width": 48,
+          "color": "#C3FA89",
+          "visible": true
+        },
+        "countdown": {
+          "x": 75,
+          "y": 78,
+          "size": 5.1,
+          "width": 40,
+          "color": "#C3FA89",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#C3FA89",
+        "intensity": 18,
+        "x": 75,
+        "y": 78,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design1820261223",
+      "name": "عقارب الفيروز",
+      "file": "widgets/r_design1820261223.jpg",
+      "fallback": "#06272D",
+      "accent": "#87E7EF",
+      "ink": "#FFFFFF",
+      "layout": "analog",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 73,
+          "y": 30,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 73,
+          "y": 49,
+          "size": 10,
+          "width": 48,
+          "color": "#87E7EF",
+          "visible": true
+        },
+        "countdown": {
+          "x": 73,
+          "y": 78,
+          "size": 5.1,
+          "width": 40,
+          "color": "#87E7EF",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#87E7EF",
+        "intensity": 18,
+        "x": 73,
+        "y": 78,
+        "speed": 4
+      }
+    },
+    {
+      "id": "r_design1920261223",
+      "name": "ليلة النجف",
+      "file": "widgets/r_design1920261223.jpg",
+      "fallback": "#0B2345",
+      "accent": "#FFD792",
+      "ink": "#FFFFFF",
+      "layout": "horizon",
+      "months": [],
+      "added": "2026-12-23",
+      "placement": {
+        "city": {
+          "x": 84,
+          "y": 10,
+          "size": 3.8,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "date": {
+          "x": 55,
+          "y": 10,
+          "size": 3.5,
+          "width": 25,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "prayer": {
+          "x": 74,
+          "y": 27,
+          "size": 5,
+          "width": 45,
+          "color": "#FFFFFF",
+          "visible": true
+        },
+        "time": {
+          "x": 74,
+          "y": 49,
+          "size": 10,
+          "width": 48,
+          "color": "#FFD792",
+          "visible": true
+        },
+        "countdown": {
+          "x": 74,
+          "y": 81,
+          "size": 5.1,
+          "width": 40,
+          "color": "#FFD792",
+          "visible": true
+        },
+        "schedule": {
+          "x": 50,
+          "y": 93,
+          "size": 2.8,
+          "width": 92,
+          "color": "#FFFFFF",
+          "visible": false
+        },
+        "caption": {
+          "x": 18,
+          "y": 93,
+          "size": 2.8,
+          "width": 30,
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      },
+      "caption": "اللهم صلِّ على محمد وآل محمد",
+      "effect": {
+        "kind": "glow",
+        "color": "#FFD792",
+        "intensity": 18,
+        "x": 74,
+        "y": 81,
+        "speed": 4
+      }
+    }
+  ]
 }
