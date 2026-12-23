@@ -1,4 +1,18 @@
 {
  "version": 1,
- "themes": []
+ "themes": [
+  {
+   "id": "r_my03wfqqah9",
+   "name": "محرم",
+   "file": "widgets/r_my03wfqqah9.jpg",
+   "fallback": "#3A1E52",
+   "accent": "#F4D38A",
+   "ink": "#FFFFFF",
+   "layout": "strip",
+   "months": [
+    1
+   ],
+   "added": "2026-12-23"
+  }
+ ]
 }
