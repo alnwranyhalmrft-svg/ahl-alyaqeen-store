@@ -24,6 +24,31 @@ button.pri{background:var(--acc);color:#1b1407}button:disabled{opacity:.5}
 code{background:#0e1629;border:1px solid var(--line);border-radius:8px;padding:2px 6px;direction:ltr;display:inline-block;word-break:break-all}
 #sync675{position:fixed;inset:0;z-index:50;background:rgba(5,9,20,.8);display:flex;justify-content:center;overflow:auto}.sy-box{width:100%;max-width:720px;background:var(--bg);min-height:100%;padding:12px 14px 40px}.sy-top{display:flex;gap:10px;align-items:center;margin-bottom:10px}.sy-top b{display:block;font-size:17px}.sy-top small{color:var(--mut)}.sy-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.sy-time{font:700 18px monospace;min-width:110px;direction:ltr}.sy-now{margin:12px 0 8px;padding:14px;border-radius:14px;background:var(--card);border:1px solid var(--line)}.sy-now p{margin:6px 0 0;font-size:22px;line-height:1.9}.sy-now small{color:var(--acc)}.sy-mark{width:100%;padding:22px!important;font-size:20px!important;background:var(--acc)!important;color:#1b1407!important;position:sticky;top:0;z-index:2}.sy-list{display:grid;gap:4px;max-height:45vh;overflow:auto;margin-top:8px}.sy-row{display:flex;gap:10px;text-align:right;background:#0f1730!important;font-weight:400!important;padding:8px 10px!important}.sy-row em{font-style:normal;font-family:monospace;color:var(--mut);min-width:46px}.sy-row.ok em{color:var(--ok)}.sy-row.on{outline:2px solid var(--acc)}.sy-row.au em{color:#7fb3ff}.sy-row.pl{background:#1d2b55!important}.sy-row.pl span{color:#fff;font-weight:700}.sy-auto{width:100%;margin-top:10px;padding:16px!important;font-size:18px!important;background:#2f6fe0!important;color:#fff!important}.sy-auto:disabled{opacity:.4}.sy-an{margin:6px 0 0;min-height:1.4em}.sy-steps{background:#0f1730;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 10px;font-size:14px;line-height:1.9;color:var(--mut)}.sy-steps b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--acc);color:#1b1407;font-size:12px;margin:0 2px}.sy-steps u{color:var(--ink)}.sy-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}.sy-err{color:var(--no)}.sy-file{display:inline-block;color:var(--acc);text-decoration:underline;cursor:pointer;margin:0}
 .ay-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.ay-actions button{flex:1 1 130px}.ay-fields{display:grid;gap:12px;margin-top:14px}.ay-edit-box{background:#0f1730;border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:8px}.ay-edit-box .ay-edit-box{background:var(--card);margin:5px 0}.ay-edit-head{display:flex;justify-content:space-between;gap:8px;align-items:center}.ay-danger{color:#ffb3ab;background:#3a1f25;padding:7px 12px}.ay-field{margin:0}.ay-field input,.ay-field select,.ay-field textarea{margin-top:5px}.ay-edit-box h3{font-size:14px;margin:8px 0 0}.ay-sublist{display:grid;gap:6px}.ay-save{position:sticky;bottom:0;background:var(--card);padding:8px 0 12px;margin-top:12px;border-top:1px solid var(--line);z-index:4}.ay-save small{display:block;min-height:22px}.ay-edit-box input[type=file]{font-size:13px}
+#wgCard .ay-widget-demo{display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:1.95;border-radius:12px;padding:7px;overflow:hidden;background-size:cover;background-position:center;line-height:1.1;width:100%;box-sizing:border-box;position:relative;isolation:isolate}
+#wgCard .ay-widget-demo:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(0,0,0,.06));z-index:-1}
+#wgCard .ay-demo-top,#wgCard .ay-demo-main,#wgCard .ay-demo-strip{display:flex;align-items:center;justify-content:space-between;gap:4px;width:100%}
+#wgCard .ay-demo-top{font-size:9px;color:var(--ay-accent);font-weight:650}
+#wgCard .ay-demo-prayer,#wgCard .ay-demo-timer{display:flex;flex-direction:column;gap:3px;min-width:0}
+#wgCard .ay-demo-timer{font-size:10px;color:var(--ay-accent);text-align:center;direction:ltr}
+#wgCard .ay-demo-strip{font-size:7px;border-top:1px solid currentColor;padding-top:3px}
+#wgCard .ay-demo-strip span{display:flex;flex-direction:column;align-items:center}
+#wgCard .ay-demo-foot{font-size:8px;opacity:.9}
+#wgCard .mode-ring .ay-demo-timer,#wgCard .mode-analog .ay-demo-timer{border:1.5px solid var(--ay-accent);border-radius:50%;width:38px;height:38px;justify-content:center;flex-shrink:0}
+#wgCard .mode-prism .ay-demo-timer,#wgCard .mode-flip time{border:1px solid var(--ay-accent);padding:4px;border-radius:6px;background:rgba(0,0,0,.34)}
+#wgCard .mode-center .ay-demo-main,#wgCard .mode-minimal .ay-demo-main{justify-content:center;text-align:center}
+#wgCard .mode-center .ay-demo-prayer{align-items:center}
+#wgCard .mode-heritage .ay-demo-main{justify-content:flex-start;max-width:74%;align-self:flex-start}
+#wgCard .mode-heritage .ay-demo-timer{padding:3px;border-radius:6px;border:1px solid var(--ay-accent)}
+#wgCard .mode-list .ay-demo-strip{border:0;background:rgba(255,255,255,.23);border-radius:5px;padding:3px}
+#wgCard .mode-arc .ay-demo-main,#wgCard .mode-horizon .ay-demo-main{border-bottom:2px solid var(--ay-accent);border-radius:0 0 40% 40%;padding-bottom:3px}
+#wgCard .mode-crystal .ay-demo-strip{border-top:2px solid var(--ay-accent)}
+#wgCard .ay-widget-demo time{font-size:clamp(16px,4.7vw,27px);font-weight:800;letter-spacing:.01em;direction:ltr}
+#wgCard .ay-widget-demo small{font-size:10px;opacity:.94;line-height:1.4}
+#wgCard .ay-widget-demo{direction:rtl;text-align:right}#wgCard .ay-widget-demo small{color:inherit}
+#wgCard .wg-prev{max-width:420px;margin:12px auto;zoom:1}#wgCard .wg-prev .ay-widget-demo{zoom:1.9}
+#wgCard input[type=color]{height:46px;padding:4px;cursor:pointer}.wg-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.wg-months{display:flex;flex-wrap:wrap;gap:6px}.wg-months button{padding:7px 11px;font-size:13px;font-weight:500}.wg-months button[aria-pressed="true"]{background:var(--acc);color:#1b1407}
+#wgList{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:10px}.wg-item{background:#0f1730;border:1px solid var(--line);border-radius:14px;padding:8px}.wg-item b{display:block;margin:6px 2px 0}.wg-item small{display:block;margin:0 2px 8px}.wg-item .seg button{padding:7px;font-size:13px}
 </style>
 </head>
 <body>
@@ -56,6 +81,24 @@ code{background:#0e1629;border:1px solid var(--line);border-radius:8px;padding:2
 <div id="log"></div>
 </section>
 
+
+<section class="card" id="wgCard" hidden>
+<h2>أشكال الويدجت <small id="wgCnt"></small></h2>
+<p class="mut" style="margin:0 0 8px">تختار صورة، تشوف شكلها، وتنشرها. تطلع بالتطبيق ضمن «جديد من المتجر» بدون تحديث (نسخة ٦٫٩٥ وفوق).</p>
+<div class="drop" id="wgDrop"><b style="font-size:20px;color:var(--ink)">＋ اختار صورة الخلفية</b><br>الأفضل صورة عريضة وهادئة حتى الوقت ينقرأ<input id="wgFile" type="file" accept="image/*" hidden></div>
+<div id="wgEdit" hidden>
+<div class="wg-prev" id="wgPrev"></div>
+<p id="wgWarn" class="no" style="margin:4px 0" hidden></p>
+<div id="wgMoveRow"><label for="wgMove">موضع القص</label><input id="wgMove" type="range" min="0" max="100" value="50"></div>
+<div class="row"><div><label for="wgName">الاسم</label><input id="wgName" maxlength="40" placeholder="مثلاً: ليلة الرغائب"></div>
+<div><label for="wgLayout">ترتيب الشكل</label><select id="wgLayout"></select></div></div>
+<div class="wg-cols"><div><label for="wgInk">لون الكتابة</label><input id="wgInk" type="color"></div><div><label for="wgAccent">لون العداد</label><input id="wgAccent" type="color"></div><div><label for="wgBack">لون الخلفية</label><input id="wgBack" type="color"></div></div>
+<label>يطلع تلقائياً بأي شهر؟ (اختياري)</label><div class="wg-months" id="wgMonths"></div>
+<p style="margin:14px 0 0;display:flex;gap:8px"><button class="pri" type="button" id="wgSave">نشر</button><button type="button" id="wgCancel">إلغاء</button></p>
+</div>
+<div id="wgLog" role="status" style="margin-top:8px"></div>
+<div id="wgList"></div>
+</section>
 
 <section class="card" id="vadd" hidden>
 <h2>🎙 أضف أصوات</h2>
@@ -460,6 +503,53 @@ function addFiles(list){[...list].filter(f=>/^image\//.test(f.type)||/\.(heic|he
 function toB64(blob){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result.split(',')[1]);r.onerror=rej;r.readAsDataURL(blob);});}
 async function shrink(file){try{const bmp=await createImageBitmap(file);const max=2400,s=Math.min(1,max/Math.max(bmp.width,bmp.height));const c=document.createElement('canvas');c.width=Math.round(bmp.width*s);c.height=Math.round(bmp.height*s);c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);let b=await new Promise(r=>c.toBlob(r,'image/webp',0.88));if(!b||b.type!=='image/webp')b=await new Promise(r=>c.toBlob(r,'image/jpeg',0.9));return b||file;}catch(e){return file;}}
 $('publish').onclick=async()=>{const btn=$('publish');btn.disabled=true;$('log').innerHTML='';let done=0;for(const q of queue.slice()){try{if(!q.title){q.title=q.category==='shrines'?'من المراقد المقدسة':(q.category==='cinema'?'خلفية جديدة':catName(q.category));}log('جاري رفع الصورة '+(done+1)+' …');const blob=await shrink(q.file);const ext=blob.type==='image/webp'?'webp':blob.type==='image/png'?'png':'jpg';const path='images/'+q.id+'.'+ext;const r=await api(path,{method:'PUT',body:JSON.stringify({message:'صورة جديدة: '+q.title,content:await toB64(blob),branch:cfg.branch})});if(!r.ok)throw new Error('رفع الصورة '+r.status);cat.images.unshift({id:q.id,title:q.title,sub:q.sub||'',category:q.category||'cinema',file:path,added:new Date().toISOString().slice(0,10)});await saveCat('إضافة '+q.title);q.el.remove();queue=queue.filter(x=>x!==q);done++;log('✓ انرفعت الصورة '+done,'ok');}catch(e){log('✗ '+(q.title||q.file.name)+': '+e.message,'no');}}log(done?'انتهى. الصور تطلع بالتطبيق خلال ٥ دقائق تقريباً.':'ما انرفعت ولا صورة.',done?'ok':'no');render();btn.disabled=!queue.length;};
+/* ---- widget designs (widgets.json) ---- */
+function wgDemo(t){
+ const mode=t[5],isRing=mode==='ring'||mode==='analog',isList=mode==='list',strip=['strip','crystal','heritage','center','minimal','flip','arc','horizon'].includes(mode);
+ const list='<span class="ay-demo-strip"><span>الفجر <b>5:12</b></span><span>الظهر <b>12:06</b></span><span>المغرب <b>17:02</b></span></span>';
+ return '<span class="ay-widget-demo mode-'+mode+'" style="--ay-accent:'+t[3]+';--ay-ink:'+t[4]+';background-color:'+t[2]+';background-image:url('+(t[7]||'./widget-themes/ay_theme_'+t[0]+'.jpg')+');color:'+t[4]+'"><span class="ay-demo-top">بغداد <span>١٣ رجب</span></span><span class="ay-demo-main"><span class="ay-demo-prayer"><small>صلاة المغرب</small><time>17:02</time></span>'+(isRing||isList||mode==='prism'?'<span class="ay-demo-timer"><small>متبقي</small><b>01:24</b></span>':'<span class="ay-demo-timer"><b>01:24</b></span>')+'</span>'+(strip||isList?list:'<small class="ay-demo-foot">الصلاة القادمة</small>')+'</span>';
+}
+
+const WG_LAYOUTS=[['ring','حلقة العداد'],['prism','عداد كبير'],['list','قائمة الصلوات'],['strip','شريط أسفل'],['crystal','كرستال'],['heritage','تراثي'],['center','بالوسط'],['minimal','بسيط'],['flip','ساعة قلّابة'],['arc','قوس الشمس'],['analog','ساعة عقارب'],['horizon','أفق']];
+const WG_MONTHS=['محرم','صفر','ربيع ١','ربيع ٢','جمادى ١','جمادى ٢','رجب','شعبان','رمضان','شوال','ذو القعدة','ذو الحجة'];
+let wg={version:1,themes:[]},wgSha=null,wgNow=null,wgBusy=false;const wgLocal={};
+const wgSay=(t,c)=>{$('wgLog').textContent=t;$('wgLog').className=c||'';};
+const wgLum=h=>{const v=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255).map(x=>x<=.03928?x/12.92:Math.pow((x+.055)/1.055,2.4));return .2126*v[0]+.7152*v[1]+.0722*v[2];};
+const wgRatio=(a,b)=>{const x=wgLum(a),y=wgLum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);};
+const wgSrc=t=>wgLocal[t.id]||rawBase()+t.file;
+const wgShow=t=>wgDemo([t.id,'',t.fallback,t.accent,t.ink,t.layout,'store',wgSrc(t)]);
+async function wgLoad(){const r=await api('widgets.json');if(r.status===404){wg={version:1,themes:[]};wgSha=null;return;}if(!r.ok)throw new Error('GitHub '+r.status);const j=await r.json();const c=JSON.parse(ub64(j.content));if(c.version!==1||!Array.isArray(c.themes))throw new Error('ملف الأشكال غير معروف');wgSha=j.sha;wg=c;}
+// Every change is applied to the newest list, so two open panels never erase each other's work.
+async function wgCommit(msg,change){for(let i=0;i<3;i++){await wgLoad();change(wg.themes);const r=await api('widgets.json',{method:'PUT',body:JSON.stringify({message:msg,content:b64u(JSON.stringify(wg,null,1)),sha:wgSha||undefined,branch:cfg.branch})});if(r.ok){wgSha=(await r.json()).content.sha;return;}if(r.status!==409&&r.status!==422)throw new Error('حفظ القائمة '+r.status);}throw new Error('القائمة تغيّرت بنفس الوقت، حاول مرة ثانية');}
+function wgPaintList(){$('wgCnt').textContent='('+wg.themes.length+')';$('wgList').innerHTML='';wg.themes.forEach(t=>{const d=document.createElement('div');d.className='wg-item';d.innerHTML=wgShow(t)+'<b></b><small></small><div class="seg"><button type="button">تعديل</button><button type="button" class="ay-danger">حذف</button></div>';d.querySelector(':scope>b').textContent=t.name;d.querySelector(':scope>small').textContent=(t.months||[]).length?'تلقائي: '+t.months.map(m=>WG_MONTHS[m-1]).join('، '):'اختيار يدوي';const [e,x]=d.querySelectorAll('.seg button');e.onclick=()=>{if(!wgBusy)wgOpen(Object.assign({},t,{months:(t.months||[]).slice()}));};x.onclick=()=>wgDelete(t);$('wgList').appendChild(d);});}
+function wgCrop(){const b=wgNow.bmp,c=document.createElement('canvas');c.width=840;c.height=420;const k=Math.max(840/b.width,420/b.height),w=b.width*k,h=b.height*k,m=wgNow.move/100;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,840,420);g.drawImage(b,(840-w)*m,(420-h)*m,w,h);return c;}
+function wgAverage(c){const s=document.createElement('canvas');s.width=16;s.height=8;const g=s.getContext('2d');g.drawImage(c,0,0,16,8);const d=g.getImageData(0,0,16,8).data,v=[0,0,0];for(let i=0;i<d.length;i+=4)for(let j=0;j<3;j++)v[j]+=d[i+j]/128;return '#'+v.map(x=>Math.min(255,Math.round(x)).toString(16).padStart(2,'0')).join('').toUpperCase();}
+function wgDraw(){const n=wgNow;if(!n)return;$('wgPrev').innerHTML=wgShow(n);const ink=wgRatio(n.ink,n.real||n.fallback),acc=wgRatio(n.accent,n.real||n.fallback),w=$('wgWarn');w.hidden=ink>=4.5&&acc>=3;w.textContent=ink<4.5?'⚠ الكتابة ما تنقرأ زين فوق هالصورة، غيّر لونها.':'⚠ العداد ما ينقرأ زين فوق هالصورة، غيّر لونه.';}
+function wgRecrop(suggest){const c=wgCrop();wgNow.canvas=c;wgNow.real=wgAverage(c);wgLocal[wgNow.id]=c.toDataURL('image/jpeg',.88);if(suggest){const light=wgLum(wgNow.real)>.3;wgNow.fallback=wgNow.real;wgNow.ink=light?'#241B12':'#FFFFFF';wgNow.accent=light?'#5C3D0C':'#F4D38A';wgFill();}wgDraw();}
+function wgFill(){const n=wgNow;$('wgName').value=n.name;$('wgLayout').value=n.layout;$('wgInk').value=n.ink.toLowerCase();$('wgAccent').value=n.accent.toLowerCase();$('wgBack').value=n.fallback.toLowerCase();$('wgMoveRow').hidden=!n.bmp;$('wgMove').value=n.move==null?50:n.move;[...$('wgMonths').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(n.months.includes(i+1))));$('wgSave').textContent=n.bmp?'نشر':'حفظ التعديل';}
+function wgOpen(n){wgClose();wgNow=n;$('wgEdit').hidden=false;$('wgDrop').hidden=true;wgSay('');wgFill();wgDraw();$('wgEdit').scrollIntoView({block:'center',behavior:'smooth'});}
+function wgClose(){if(wgNow&&wgNow.bmp&&!wg.themes.some(t=>t.id===wgNow.id))delete wgLocal[wgNow.id];wgNow=null;$('wgEdit').hidden=true;$('wgDrop').hidden=false;$('wgFile').value='';}
+const wgNewId=()=>'r_'+Date.now().toString(36)+Math.random().toString(36).slice(2,5).padEnd(3,'0');
+async function wgPick(f){if(!f||wgBusy)return;try{const bmp=await createImageBitmap(f),id=wgNewId();wgOpen({id:id,name:'',file:'widgets/'+id+'.jpg',fallback:'#071B34',accent:'#F4D38A',ink:'#FFFFFF',layout:'strip',months:[],bmp:bmp,move:50});wgRecrop(true);if(Math.min(bmp.width/2,bmp.height)<300)wgSay('الصورة صغيرة، ممكن تطلع مو واضحة.','no');}catch(e){wgSay('ما كدرت أفتح الصورة. جرّب JPG أو PNG.','no');}}
+async function wgSaveNow(){const n=wgNow;if(!n||wgBusy)return;n.name=n.name.trim();if(!n.name){wgSay('اكتب اسم للشكل.','no');$('wgName').focus();return;}
+ wgBusy=true;$('wgSave').disabled=$('wgCancel').disabled=true;wgSay('جاري النشر…');
+ try{
+  if(n.bmp&&!n.uploaded){const blob=await new Promise(r=>n.canvas.toBlob(r,'image/jpeg',.88));const r=await api(n.file,{method:'PUT',body:JSON.stringify({message:'صورة ويدجت: '+n.name,content:await toB64(blob),branch:cfg.branch})});if(!r.ok)throw new Error('رفع الصورة '+r.status);n.uploaded=true;}
+  const t={id:n.id,name:n.name,file:n.file,fallback:n.fallback.toUpperCase(),accent:n.accent.toUpperCase(),ink:n.ink.toUpperCase(),layout:n.layout,months:n.months.slice().sort((a,b)=>a-b),added:n.added||new Date().toISOString().slice(0,10)};
+  await wgCommit((n.added?'تعديل':'إضافة')+' ويدجت: '+t.name,L=>{const i=L.findIndex(x=>x.id===t.id);if(i<0)L.unshift(t);else L[i]=t;L.forEach(x=>{if(x!==t&&x.months)x.months=x.months.filter(m=>!t.months.includes(m));});});
+  wgClose();wgPaintList();wgSay('✓ انحفظ. يطلع بالتطبيق خلال ٥ دقائق تقريباً.','ok');
+ }catch(e){wgSay('✗ ما انحفظ: '+e.message,'no');}
+ wgBusy=false;$('wgSave').disabled=$('wgCancel').disabled=false;}
+async function wgDelete(t){if(wgBusy||!confirm('تحذف «'+t.name+'»؟ اللي مختاره يرجع عنده شكل الشهر.'))return;wgBusy=true;wgSay('جاري الحذف…');
+ try{await wgCommit('حذف ويدجت: '+t.name,L=>{const i=L.findIndex(x=>x.id===t.id);if(i>=0)L.splice(i,1);});if(wgNow&&wgNow.id===t.id)wgClose();wgPaintList();wgSay('✓ انحذف.','ok');
+  const r=await api(t.file);if(r.ok)await api(t.file,{method:'DELETE',body:JSON.stringify({message:'حذف صورة ويدجت: '+t.name,sha:(await r.json()).sha,branch:cfg.branch})});
+ }catch(e){wgSay('✗ '+e.message,'no');}wgBusy=false;}
+$('wgLayout').innerHTML=WG_LAYOUTS.map(x=>'<option value="'+x[0]+'">'+x[1]+'</option>').join('');
+WG_MONTHS.forEach((m,i)=>{const b=document.createElement('button');b.type='button';b.textContent=m;b.setAttribute('aria-pressed','false');b.onclick=()=>{const L=wgNow.months,k=L.indexOf(i+1);if(k<0)L.push(i+1);else L.splice(k,1);b.setAttribute('aria-pressed',String(k<0));};$('wgMonths').appendChild(b);});
+[['wgInk','ink'],['wgAccent','accent'],['wgBack','fallback'],['wgLayout','layout']].forEach(([id,k])=>{$(id).oninput=$(id).onchange=()=>{wgNow[k]=k==='layout'?$(id).value:$(id).value.toUpperCase();wgDraw();};});
+$('wgName').oninput=()=>{wgNow.name=$('wgName').value;};$('wgMove').oninput=()=>{wgNow.move=+$('wgMove').value;if(wgNow.uploaded){/* a stored picture is never replaced: phones keep it by id */delete wgLocal[wgNow.id];wgNow.id=wgNewId();wgNow.file='widgets/'+wgNow.id+'.jpg';wgNow.uploaded=false;}wgRecrop(false);};
+$('wgDrop').onclick=()=>$('wgFile').click();$('wgFile').onclick=e=>e.stopPropagation();$('wgFile').onchange=()=>wgPick($('wgFile').files[0]);$('wgSave').onclick=wgSaveNow;$('wgCancel').onclick=()=>{if(!wgBusy){wgClose();wgSay('');}};
+const connW=$('connect').onclick;$('connect').onclick=async()=>{await connW();if(!$('setup').classList.contains('done'))return;$('wgCard').hidden=false;try{await wgLoad();wgPaintList();}catch(e){wgSay('ما كدرت أقرأ الأشكال: '+e.message,'no');}};
 })();
 </script>
 </body>
