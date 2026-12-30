@@ -2842,6 +2842,33 @@
       "sourcePage": "https://shiamedia.com/play-ycubEJ",
       "credit": "جهاد الحداد / صوت الشيعة",
       "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-jihad-Jz2NM",
+      "item": "tawassul",
+      "name": "دعاء التوسل — جهاد الحداد (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-Jz2NM",
+      "sourcePage": "https://shiamedia.com/play-Jz2NM",
+      "credit": "جهاد الحداد / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-jihad-tHrA3",
+      "item": "sabah",
+      "name": "دعاء الصباح — جهاد الحداد (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-tHrA3",
+      "sourcePage": "https://shiamedia.com/play-tHrA3",
+      "credit": "جهاد الحداد / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-jihad-z3C0E",
+      "item": "ahd",
+      "name": "دعاء العهد — جهاد الحداد (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-z3C0E",
+      "sourcePage": "https://shiamedia.com/play-z3C0E",
+      "credit": "جهاد الحداد / صوت الشيعة",
+      "sourceType": "external-public-stream"
     }
   ]
 }
