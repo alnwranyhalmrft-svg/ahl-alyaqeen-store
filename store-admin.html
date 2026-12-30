@@ -114,6 +114,25 @@ code{background:#0e1629;border:1px solid var(--line);border-radius:8px;padding:2
 <div id="wgList"></div>
 </section>
 
+<section class="card" id="dvCard" hidden>
+<h2>📿 أدعية وزيارات جديدة <small id="dvCnt"></small></h2>
+<p class="mut" style="margin:0 0 8px">تكتب الدعاء أو الزيارة هنا، وتطلع صفحتها للناس بدون تحديث (نسخة ٧٫٠٢ وفوق). والصوت والمزامنة هم مباشر.</p>
+<button type="button" class="pri" id="dvNew">＋ دعاء أو زيارة جديدة</button>
+<div id="dvEdit" hidden>
+<div class="row"><div><label for="dvKind">النوع</label><select id="dvKind"><option value="dua">دعاء</option><option value="ziyarat">زيارة</option></select></div>
+<div><label for="dvTitle">الاسم</label><input id="dvTitle" maxlength="90" placeholder="مثلاً: دعاء العديلة"></div></div>
+<label for="dvShort">وصف قصير (اختياري)</label><input id="dvShort" maxlength="90" placeholder="مثلاً: يُقرأ ليلة الجمعة">
+<label for="dvText">النص</label><textarea id="dvText" rows="10" style="line-height:2;font-size:17px" placeholder="الصق النص كامل. كل سطر هنا يطلع سطر بالبرنامج."></textarea>
+<small>السطر الطويل ينقسم وحده عند الفارزة. اللي يبدي بـ # يطلع عنوان، واللي يبدي بـ § يطلع ملاحظة وما ينقرا ويه الصوت.</small>
+<label for="dvSource">المصدر</label><input id="dvSource" maxlength="200" placeholder="مثلاً: مفاتيح الجنان">
+<label for="dvAbout">نبذة (اختياري)</label><textarea id="dvAbout" rows="2" maxlength="600"></textarea>
+<div class="row"><div><label for="dvAudio">الصوت (اختياري)</label><input id="dvAudio" type="file" accept="audio/*,.mp3,.m4a,.aac,.wav"></div>
+<div><label for="dvVoice">اسم القارئ</label><input id="dvVoice" maxlength="80" placeholder="مثلاً: جهاد الحداد"></div></div>
+<p style="margin:12px 0 0;display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="pri" id="dvSave">نشر</button><button type="button" id="dvCancel">إلغاء</button></p>
+</div>
+<div id="dvLog" role="status" style="margin-top:8px"></div>
+<div id="dvList" style="display:grid;gap:8px;margin-top:10px"></div>
+</section>
 <section class="card" id="vadd" hidden>
 <h2>🎙 أضف أصوات</h2>
 <p class="mut" style="margin:0 0 8px">نوع الصوت:</p>
@@ -214,7 +233,7 @@ function guessItem(n){for(const [id,re] of KW)if(re.test(n))return id;return '';
 function guessName(n){for(const [re,nm] of RC)if(re.test(n))return nm;let x=n.replace(/\.[a-z0-9]+$/i,'').replace(/[_\-.]+/g,' ').replace(/دعا[ءی]?|دعاي|زيارة|زیارت|اذان|أذان|azan|adhan|با صدای|بصوت|صوت|mp3|\d+/gi,' ');KW.forEach(([,re])=>{x=x.replace(new RegExp(re.source,'gi'),' ');});x=x.replace(/\s+/g,' ').trim();return x.length>=3?x:'';}
 async function loadV(){const r=await api('voices.json');if(r.status===404){vcat={version:1,adhan:[],recordings:[]};vSha=null;return;}if(!r.ok)throw new Error('GitHub '+r.status);const j=await r.json();vSha=j.sha;vcat=JSON.parse(ub64(j.content));vcat.adhan=vcat.adhan||[];vcat.recordings=vcat.recordings||[];}
 async function saveV(msg){for(let i=0;i<3;i++){const r=await api('voices.json',{method:'PUT',body:JSON.stringify({message:msg,content:b64u(JSON.stringify(vcat,null,1)),sha:vSha||undefined,branch:cfg.branch})});if(r.ok){vSha=(await r.json()).content.sha;return;}if(r.status===409||r.status===422){const a=vcat.adhan,b=vcat.recordings;await loadV();const ia=new Set(vcat.adhan.map(x=>x.id)),ib=new Set(vcat.recordings.map(x=>x.id));a.forEach(x=>{if(!ia.has(x.id))vcat.adhan.push(x);});b.forEach(x=>{if(!ib.has(x.id))vcat.recordings.push(x);});continue;}throw new Error('حفظ قائمة الأصوات '+r.status);}}
-function itemName(id){const x=ITEMS.find(i=>i[0]===id);return x?x[1]:id;}
+function itemName(id){const x=ITEMS.find(i=>i[0]===id)||ITEMS.find(i=>'z-'+i[0]===id);return x?x[1]:id;}
 function renderV(){const all=vcat.adhan.map(a=>({k:'adhan',x:a,t:(a.madhab==='sunni'?'أذان سنّي':'أذان شيعي')})).concat(vcat.recordings.map(r=>({k:'rec',x:r,t:itemName(r.item)})));$('vcnt').textContent='('+all.length+')';$('vgrid').innerHTML='';
  all.forEach(o=>{const d=document.createElement('div');d.style.cssText='display:flex;gap:10px;align-items:center;background:#0f1730;border:1px solid var(--line);border-radius:12px;padding:8px 10px';d.innerHTML='<span style="flex:1"><b></b><br><small></small></span><audio controls preload="none" style="width:150px;height:34px"></audio><button type="button" style="background:#3a1f25;color:#ffb3ab;padding:8px 10px">حذف</button>';d.querySelector('b').textContent=o.x.name;d.querySelector('small').textContent=o.t;d.querySelector('audio').src=/^https:\/\//i.test(o.x.file)?o.x.file:rawBase()+o.x.file;d.querySelector('button').onclick=()=>delV(o,d);$('vgrid').appendChild(d);});}
 async function delV(o,el){if(!confirm('تحذف «'+o.x.name+'»؟'))return;try{if(o.k==='adhan')vcat.adhan=vcat.adhan.filter(x=>x.id!==o.x.id);else vcat.recordings=vcat.recordings.filter(x=>x.id!==o.x.id);await saveV('حذف '+o.x.id);if(!/^https:\/\//i.test(o.x.file)){const g=await api(o.x.file);if(g.ok){const j=await g.json();await api(o.x.file,{method:'DELETE',body:JSON.stringify({message:'حذف '+o.x.file,sha:j.sha,branch:cfg.branch})});}}el.remove();renderV();}catch(e){alert('ما گدرت أحذف: '+e.message);}}
@@ -324,11 +343,11 @@ function autoFill(L,t,man,an){const idx=L.map((l,j)=>j).filter(j=>man.has(L[j][0
   const seg=L.slice(ja,jb);const b=alignSeg(seg,ta,tb,an);for(let k=1;k<seg.length;k++){t[seg[k][0]]=+b[k-1].toFixed(2);filled++;}}
  for(let j=0;j<idx[0];j++)delete t[L[j][0]];return filled;}
 
-async function openSync(rec){let D;try{D=(await loadDT()).items[rec.item];}catch(e){alert(e.message);return;}if(!D){alert('ما لگيت نص هذا الدعاء');return;}
+async function openSync(rec){let D=dvText(rec.item);if(!D)try{D=(await loadDT()).items[rec.item];}catch(e){alert(e.message);return;}if(!D){alert('ما لگيت نص هذا الدعاء');return;}
  const key='sync675-'+rec.id;let t={},man=new Set();try{const dr=JSON.parse(localStorage.getItem(key)||'null');if(dr&&dr.t){t=dr.t;man=new Set(dr.m||[]);}else if(dr){t=dr;}else{t=Object.assign({},rec.timing||{});}}catch(e){t=Object.assign({},rec.timing||{});}
  if(rec.n&&rec.n!==D.n&&rec.timing&&!Object.keys(t).length){t={};}
  const L=D.lines;if(!man.size&&t[L[0][0]]!=null)man.add(L[0][0]);
- let ptr=0;while(ptr<L.length-1&&t[L[ptr][0]]!=null)ptr++;let src=rawBase()+rec.file;
+ let ptr=0;while(ptr<L.length-1&&t[L[ptr][0]]!=null)ptr++;const ext=/^https:\/\//i.test(rec.file);let src=ext?rec.file:rawBase()+rec.file;
  const ov=document.createElement('div');ov.id='sync675';ov.innerHTML=`<div class="sy-box"><div class="sy-top"><button type="button" data-x>✕</button><div><b></b><small></small></div></div>
  <audio preload="auto" crossorigin="anonymous"></audio><p class="sy-err" hidden>ما گدرت أشغّل الصوت من المتجر. <label class="sy-file">📂 اختاره من جهازك<input type="file" accept="audio/*" hidden></label></p>
  <div class="sy-steps"><b>١</b> شغّل الصوت، ومن يبدي القارئ <u>أول سطر</u> اضغط الزر الأصفر. <b>٢</b> اضغط «⚡ زامن الباقي تلقائياً». <b>٣</b> اسمع شوية، وإذا سطر طلع غلط اضغطه بالقائمة وأشّره من جديد — الباقي يتعدّل وحده.</div>
@@ -338,7 +357,7 @@ async function openSync(rec){let D;try{D=(await loadDT()).items[rec.item];}catch
  <div class="sy-list"></div><div class="sy-foot"><span class="sy-cnt"></span><button type="button" class="pri" data-save>💾 احفظ المزامنة</button></div></div>`;
  document.body.appendChild(ov);document.body.style.overflow='hidden';
  ov.querySelector('.sy-top b').textContent=D.title;ov.querySelector('.sy-top small').textContent='بصوت '+rec.name;
- const A=ov.querySelector('audio');A.src=src;let spd=1,an=null,follow=-1;
+ const A=ov.querySelector('audio');if(ext)A.removeAttribute('crossorigin');A.src=src;let spd=1,an=null,follow=-1;
  A.onerror=()=>{ov.querySelector('.sy-err').hidden=false;};
  ov.querySelector('.sy-file input').onchange=e=>{const f=e.target.files[0];if(f){src=URL.createObjectURL(f);A.src=src;an=null;ov.querySelector('.sy-err').hidden=true;}};
  const list=ov.querySelector('.sy-list'),anP=ov.querySelector('.sy-an');
@@ -350,7 +369,7 @@ async function openSync(rec){let D;try{D=(await loadDT()).items[rec.item];}catch
    b.onclick=()=>{ptr=j;const prev=j>0?t[L[j-1][0]]:0;const at=t[l[0]]!=null?t[l[0]]:prev;if(at!=null&&isFinite(at))A.currentTime=Math.max(0,at-1.5);paint();};list.appendChild(b);});
   const on=list.querySelector('.pl')||list.querySelector('.on');if(on)on.scrollIntoView({block:'nearest'});draft();}
  async function runAuto(quiet){if(t[L[0][0]]==null){if(!quiet)alert('أشّر أول سطر أول');return false;}
-  try{if(!an)an=await analyzeAudio(src,m=>{anP.textContent=m;});}catch(e){anP.textContent='';alert('ما گدرت أحلل الصوت: '+e.message+'\nكمّل التأشير باليد.');return false;}
+  try{if(!an)an=await analyzeAudio(src,m=>{anP.textContent=m;});}catch(e){anP.textContent='';if(ext&&src===rec.file){ov.querySelector('.sy-err').hidden=false;alert('هذا الصوت على موقع ثاني، والمزامنة التلقائية تحتاج الملف نفسه. اختاره من جهازك، أو كمّل التأشير باليد.');}else alert('ما گدرت أحلل الصوت: '+e.message+'\nكمّل التأشير باليد.');return false;}
   const n=autoFill(L,t,man,an);anP.textContent='✓ انزامنت '+n+' سطر تلقائياً — شغّل واسمع، وصحّح أي سطر غلط';paint();return true;}
  function mark(){if(A.paused&&!A.currentTime){A.play().catch(()=>{});return;}const tm=Math.max(0,+(A.currentTime-0.25*spd).toFixed(2));
   const prevM=L.slice(0,ptr).map(l=>l[0]).filter(i=>man.has(i)).pop();if(prevM!=null&&tm<t[prevM]){alert('هذا الوقت قبل سطر مأشّر قبله — ارجع للسطر الصحيح');return;}
@@ -590,6 +609,40 @@ WG_MONTHS.forEach((m,i)=>{const b=document.createElement('button');b.type='butto
 $('wgName').oninput=()=>{wgNow.name=$('wgName').value;};$('wgMove').oninput=()=>{wgNow.move=+$('wgMove').value;if(wgNow.uploaded){/* a stored picture is never replaced: phones keep it by id */delete wgLocal[wgNow.id];wgNow.id=wgNewId();wgNow.file='widgets/'+wgNow.id+'.jpg';wgNow.uploaded=false;}wgRecrop(false);};
 $('wgDrop').onclick=()=>$('wgFile').click();$('wgFile').onclick=e=>e.stopPropagation();$('wgFile').onchange=()=>wgPick($('wgFile').files[0]);$('wgSave').onclick=wgSaveNow;$('wgCancel').onclick=()=>{if(!wgBusy){wgClose();wgSay('');}};
 const connW=$('connect').onclick;$('connect').onclick=async()=>{await connW();if(!$('setup').classList.contains('done'))return;$('wgCard').hidden=false;try{await wgLoad();wgPaintList();}catch(e){wgSay('ما كدرت أقرأ الأشكال: '+e.message,'no');}};
+/* ---- new prayers and visits (devotions.json) ---- */
+let dv={version:1,items:[]},dvSha=null,dvNow=null,dvBusy=false;
+const dvSay=(t,c)=>{$('dvLog').textContent=t;$('dvLog').className=c||'';};
+const dvBare=s=>s.replace(/[\u064B-\u065F\u0670]/g,'').length;
+// One line per row; a long row is cut at its commas and full stops so it reads and syncs well.
+function dvLines(text){const out=[];String(text).replace(/[<>&"`]/g,'').split(/\r?\n/).map(x=>x.replace(/\s+/g,' ').trim()).filter(Boolean).forEach(l=>{if(/^[#§]/.test(l)||dvBare(l)<=110){out.push(l);return;}let cur='';l.split(/(?<=[،,.؛;:؟!])\s+/).forEach(p=>{if(cur&&dvBare(cur+' '+p)>85){out.push(cur);cur=p;}else cur=cur?cur+' '+p:p;});if(cur)out.push(cur);});return out;}
+function dvText(id){const d=dv.items.find(x=>x.id===id);return d?{title:d.title,n:d.lines.length,lines:d.lines.map((l,i)=>[i,l]).filter(x=>!/^[#§]/.test(x[1]))}:null;}
+async function dvLoad(){const r=await api('devotions.json');if(r.status===404){dv={version:1,items:[]};dvSha=null;return;}if(!r.ok)throw new Error('GitHub '+r.status);const j=await r.json(),c=JSON.parse(ub64(j.content));if(c.version!==1||!Array.isArray(c.items))throw new Error('ملف الأدعية غير معروف');dvSha=j.sha;dv=c;}
+async function dvCommit(msg,change){for(let i=0;i<3;i++){await dvLoad();change(dv.items);const r=await api('devotions.json',{method:'PUT',body:JSON.stringify({message:msg,content:b64u(JSON.stringify(dv,null,1)),sha:dvSha||undefined,branch:cfg.branch})});if(r.ok){dvSha=(await r.json()).content.sha;return;}if(r.status!==409&&r.status!==422)throw new Error('الحفظ '+r.status);}throw new Error('القائمة تغيّرت بنفس الوقت، حاول مرة ثانية');}
+function dvItems(){for(let i=ITEMS.length-1;i>=0;i--)if(/^live-/.test(ITEMS[i][0]))ITEMS.splice(i,1);dv.items.slice().reverse().forEach(d=>ITEMS.unshift([d.id,d.title]));vq.forEach(q=>{if(q.state==='wait')paintQ(q);});}
+function dvPaint(){dvItems();$('dvCnt').textContent='('+dv.items.length+')';$('dvList').innerHTML='';dv.items.forEach(d=>{const n=vcat.recordings.filter(r=>r.item===d.id).length,e=document.createElement('div');e.style.cssText='display:flex;gap:8px;align-items:center;background:#0f1730;border:1px solid var(--line);border-radius:12px;padding:8px 10px';e.innerHTML='<span style="flex:1"><b></b><br><small></small></span><button type="button">تعديل</button><button type="button" class="ay-danger">حذف</button>';e.querySelector('b').textContent=d.title;e.querySelector('small').textContent=(d.kind==='ziyarat'?'زيارة':'دعاء')+' · '+d.lines.length+' سطر · '+(n?n+' صوت':'بدون صوت');const [a,x]=e.querySelectorAll('button');a.onclick=()=>dvOpen(d);x.onclick=()=>dvDelete(d);$('dvList').appendChild(e);});}
+function dvOpen(d){if(dvBusy)return;dvNow=d||null;$('dvKind').value=d?d.kind:'dua';$('dvTitle').value=d?d.title:'';$('dvShort').value=d?d.short||'':'';$('dvText').value=d?d.lines.join('\n'):'';$('dvSource').value=d?d.source||'':'';$('dvAbout').value=d?d.about||'':'';$('dvAudio').value='';$('dvVoice').value='';$('dvSave').textContent=d?'حفظ التعديل':'نشر';$('dvEdit').hidden=false;$('dvNew').hidden=true;dvSay('');$('dvEdit').scrollIntoView({block:'start',behavior:'smooth'});}
+function dvClose(){dvNow=null;$('dvEdit').hidden=true;$('dvNew').hidden=false;}
+async function dvSaveNow(){if(dvBusy)return;const title=$('dvTitle').value.replace(/[<>&"`]/g,'').trim(),lines=dvLines($('dvText').value),source=$('dvSource').value.trim(),file=$('dvAudio').files[0],voice=$('dvVoice').value.trim();
+ if(!title){dvSay('اكتب الاسم.','no');$('dvTitle').focus();return;}if(!lines.some(l=>!/^[#§]/.test(l))){dvSay('الصق النص.','no');$('dvText').focus();return;}if(!source){dvSay('اكتب المصدر، حتى الناس تعرف منين النص.','no');$('dvSource').focus();return;}
+ if(file&&!voice){dvSay('اكتب اسم القارئ.','no');$('dvVoice').focus();return;}if(file&&file.size>95*1048576){dvSay('ملف الصوت أكبر من 95MB، صغّره.','no');return;}
+ const old=dvNow;if(old&&old.lines.join('\n')!==lines.join('\n')&&vcat.recordings.some(r=>r.item===old.id&&r.timing)&&!confirm('غيّرت النص. المزامنة القديمة ممكن ما تطابق، ولازم تزامنه من جديد. تكمل؟'))return;
+ dvBusy=true;$('dvSave').disabled=$('dvCancel').disabled=true;dvSay('جاري النشر…');let done=false,rec=null;
+ try{const id=old?old.id:'live-'+Date.now().toString(36)+Math.random().toString(36).slice(2,5).padEnd(3,'0');
+  const d={id,kind:$('dvKind').value,title,short:$('dvShort').value.trim(),color:old&&old.color||['#2E6FA8','#B98A2C','#6A3FA0','#177C78','#C2416B'][dv.items.length%5],source,about:$('dvAbout').value.trim(),lines,added:old&&old.added||new Date().toISOString().slice(0,10)};
+  await dvCommit((old?'تعديل ':'إضافة ')+title,L=>{const i=L.findIndex(x=>x.id===id);if(i<0)L.unshift(d);else L[i]=d;});done=true;dvNow=d;$('dvSave').textContent='حفظ التعديل';
+  if(file){dvSay('انحفظ النص. جاري رفع الصوت…');const ext=(file.name.match(/\.([a-z0-9]+)$/i)||[,'mp3'])[1].toLowerCase(),vid=id+'-'+Date.now().toString(36),path='voices/'+vid+'.'+ext;const r=await api(path,{method:'PUT',body:JSON.stringify({message:'صوت '+title+' — '+voice,content:await fileB64(file),branch:cfg.branch})});if(!r.ok)throw new Error('رفع الصوت '+r.status);await loadV();rec={id:vid,item:id,name:title+' — '+voice,file:path};vcat.recordings.push(rec);await saveV('إضافة '+rec.name);}
+  dvClose();dvPaint();renderV();dvSay('✓ انتشر. يطلع بالتطبيق خلال ٥ دقائق تقريباً.','ok');
+ }catch(e){dvPaint();dvSay('✗ '+(done?'النص انحفظ، بس الصوت ما انرفع: ':'ما انحفظ: ')+e.message,'no');rec=null;}
+ dvBusy=false;$('dvSave').disabled=$('dvCancel').disabled=false;
+ if(rec&&confirm('انرفع الصوت. تزامنه ويه النص هسه؟'))openSync(vcat.recordings.find(r=>r.id===rec.id)||rec);}
+async function dvDelete(d){if(dvBusy||!confirm('تحذف «'+d.title+'» وأصواته من البرنامج؟'))return;dvBusy=true;dvSay('جاري الحذف…');
+ try{await dvCommit('حذف '+d.title,L=>{const i=L.findIndex(x=>x.id===d.id);if(i>=0)L.splice(i,1);});if(dvNow&&dvNow.id===d.id)dvClose();
+  await loadV();const gone=vcat.recordings.filter(r=>r.item===d.id);if(gone.length){vcat.recordings=vcat.recordings.filter(r=>r.item!==d.id);await saveV('حذف أصوات '+d.title);for(const g of gone){if(/^https:/i.test(g.file))continue;const r=await api(g.file);if(r.ok)await api(g.file,{method:'DELETE',body:JSON.stringify({message:'حذف '+g.file,sha:(await r.json()).sha,branch:cfg.branch})});}}
+  dvPaint();renderV();dvSay('✓ انحذف.','ok');}catch(e){dvPaint();dvSay('✗ '+e.message,'no');}dvBusy=false;}
+$('dvNew').onclick=()=>dvOpen(null);$('dvCancel').onclick=()=>{if(!dvBusy){dvClose();dvSay('');}};$('dvSave').onclick=dvSaveNow;
+const connD=$('connect').onclick;$('connect').onclick=async()=>{await connD();if(!$('setup').classList.contains('done'))return;
+ try{const D=await loadDT(),have=new Set(ITEMS.map(i=>i[0]));Object.keys(D.items).forEach(k=>{if(!have.has(k)&&!have.has(k.replace(/^z-/,'')))ITEMS.push([k,D.items[k].title]);});}catch(e){}
+ $('dvCard').hidden=false;try{await dvLoad();dvPaint();renderV();}catch(e){dvSay('ما كدرت أقرأ الأدعية: '+e.message,'no');}};
 })();
 </script>
 </body>
