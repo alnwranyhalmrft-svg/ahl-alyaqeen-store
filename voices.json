@@ -2815,6 +2815,33 @@
       "sourcePage": "https://shiamedia.com/play-chRm4",
       "credit": "جهاد الحداد / صوت الشيعة",
       "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-jihad-WwOLq",
+      "item": "shabaniya",
+      "name": "المناجاة الشعبانية — جهاد الحداد (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-WwOLq",
+      "sourcePage": "https://shiamedia.com/play-WwOLq",
+      "credit": "جهاد الحداد / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-jihad-0Hs35",
+      "item": "baha",
+      "name": "دعاء البهاء — جهاد الحداد (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-0Hs35",
+      "sourcePage": "https://shiamedia.com/play-0Hs35",
+      "credit": "جهاد الحداد / صوت الشيعة",
+      "sourceType": "external-public-stream"
+    },
+    {
+      "id": "shiavoice-jihad-ycubEJ",
+      "item": "rajab",
+      "name": "أدعية شهر رجب — جهاد الحداد (صوت الشيعة)",
+      "file": "https://shiamedia.com/stream-ycubEJ",
+      "sourcePage": "https://shiamedia.com/play-ycubEJ",
+      "credit": "جهاد الحداد / صوت الشيعة",
+      "sourceType": "external-public-stream"
     }
   ]
 }
